@@ -1,0 +1,924 @@
+{
+ "summary": {
+  "arm": "fewshot",
+  "n": 50,
+  "schema_valid_pct": 70.0,
+  "label_agreement_vs_teacher": {
+   "section_type": 45.7,
+   "specificity": 22.9,
+   "numeric_density": 31.4,
+   "forward_looking": 31.4,
+   "audience_level": 48.6
+  },
+  "macro_avg": 36.0,
+  "latency_p50_ms": 1028,
+  "latency_p90_ms": 2350
+ },
+ "rows": [
+  {
+   "name": "2a45adeaf5f9.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1321741_2020.htm::section_1",
+   "latency_ms": 2335,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1972
+  },
+  {
+   "name": "624864500492.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1582982_2020.htm::section_1",
+   "latency_ms": 1002,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company discusses its healthcare IT solutions and industry market trends, highlighting challenges and future outlooks in the healthcare sector.",
+    "section_type": "financial_analysis",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 368
+  },
+  {
+   "name": "b7ab38da97b1.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#896747_2020.htm::section_1",
+   "latency_ms": 1013,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company faces challenges with limited operational capacity and financial constraints, raising doubts about its ability to continue as a going concern.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "general"
+   },
+   "raw_len": 361
+  },
+  {
+   "name": "8145f69558b2.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#860413_2020.htm::section_1A",
+   "latency_ms": 995,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company faces uncertainties regarding its ability to continue operations due to recurring losses and insufficient cash resources despite raising some funds recently.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 377
+  },
+  {
+   "name": "8029dc491d5e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1037868_2020.htm::section_1",
+   "latency_ms": 994,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company faces challenges with limited market share and operational inefficiencies, but continues to expand through strategic acquisitions and management support.",
+    "section_type": "financial_analysis",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 379
+  },
+  {
+   "name": "a91f70c153c1.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1325879_2020.htm::section_1",
+   "latency_ms": 2364,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2064
+  },
+  {
+   "name": "08284e32d764.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1037868_2020.htm::section_7",
+   "latency_ms": 2375,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2003
+  },
+  {
+   "name": "b2e4c8a7b2b9.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1703157_2020.htm::section_1A",
+   "latency_ms": 2322,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1959
+  },
+  {
+   "name": "c615e4ea3832.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1769663_2020.htm::section_1A",
+   "latency_ms": 1012,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company faces uncertainties due to economic disruptions and potential financial challenges, including the impact of the pandemic on operations and future prospects.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 376
+  },
+  {
+   "name": "7644eaf0fdf7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1718108_2020.htm::section_1A",
+   "latency_ms": 996,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company faces concerns about its ability to continue operations due to recurring losses and insufficient cash resources despite raising some funds recently.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 368
+  },
+  {
+   "name": "038b6d5ee424.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1501570_2020.htm::section_1A",
+   "latency_ms": 1042,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company faces significant risks related to its business concentration in the Dallas-Fort Worth metroplex and Houston metropolitan area, with potential adverse economic impacts on its financial condition and operations.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 430
+  },
+  {
+   "name": "2e5e9e7829a5.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#79282_2020.htm::section_1A",
+   "latency_ms": 2338,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1924
+  },
+  {
+   "name": "0bdd99052548.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1769663_2020.htm::section_7",
+   "latency_ms": 2299,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2105
+  },
+  {
+   "name": "57c3bcfb6d76.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1099219_2020.htm::section_7",
+   "latency_ms": 2338,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1993
+  },
+  {
+   "name": "cd339a632ebe.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#19745_2020.htm::section_7",
+   "latency_ms": 997,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company faces uncertainties regarding its ability to continue operations due to financial and operational challenges, including limited resources and potential future disruptions.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 391
+  },
+  {
+   "name": "518a1247c70b.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1770121_2020.htm::section_1A",
+   "latency_ms": 2199,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company is a preclinical stage biotechnology company facing significant losses and a deficit, with no products approved for sale and expected to incur losses for the foreseeable future.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 1813
+  },
+  {
+   "name": "78536742e996.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1683695_2020.htm::section_1",
+   "latency_ms": 1015,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company discusses its business operations and remittance services, highlighting challenges in meeting financial needs and the reliance on external financing.",
+    "section_type": "business_overview",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 374
+  },
+  {
+   "name": "1296ac9dafa4.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1011570_2020.htm::section_1",
+   "latency_ms": 2058,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company expands into new markets and develops business segments, highlighting their growth and strategic opportunities in different segments.",
+    "section_type": "business_overview",
+    "specificity": "boilerplate",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 1642
+  },
+  {
+   "name": "67d56f902e29.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1425355_2020.htm::section_1",
+   "latency_ms": 2445,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2054
+  },
+  {
+   "name": "690184854723.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1346302_2020.htm::section_7",
+   "latency_ms": 1007,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company faces uncertainties regarding its ability to continue operations due to recurring losses and insufficient cash resources despite raising some funds recently.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 377
+  },
+  {
+   "name": "c7591ae7aeb4.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1666700_2020.htm::section_7",
+   "latency_ms": 1021,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company faces uncertainties regarding its ability to continue operations due to recurring losses and insufficient cash resources despite raising some funds recently.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "general"
+   },
+   "raw_len": 376
+  },
+  {
+   "name": "f67266c9c8e5.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#9326_2020.htm::section_1",
+   "latency_ms": 988,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company faces challenges with limited operational capacity and financial constraints, raising doubts about its ability to continue as a going concern.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "general"
+   },
+   "raw_len": 361
+  },
+  {
+   "name": "3c6cf9fe779d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1609258_2020.htm::section_7",
+   "latency_ms": 2341,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2004
+  },
+  {
+   "name": "18e07005f1fa.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#812152_2020.htm::section_1",
+   "latency_ms": 1070,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company faces doubts about its ability to continue operations due to recurring losses and insufficient cash resources despite raising some funds recently.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "general"
+   },
+   "raw_len": 365
+  },
+  {
+   "name": "84883c54d383.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#882835_2020.htm::section_7",
+   "latency_ms": 991,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company faces doubts about its ability to continue operations due to recurring losses and insufficient cash resources despite raising some funds recently.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 366
+  },
+  {
+   "name": "dacc7efea2b8.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1321741_2020.htm::section_1A",
+   "latency_ms": 988,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company faces uncertainties regarding its ability to continue operations and financial stability, as highlighted in the risk factors section.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 353
+  },
+  {
+   "name": "46ec3461b286.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#56978_2020.htm::section_1A",
+   "latency_ms": 2304,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2069
+  },
+  {
+   "name": "2a9966802d44.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#69633_2020.htm::section_1A",
+   "latency_ms": 2305,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2012
+  },
+  {
+   "name": "af6c7835352e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#80035_2020.htm::section_1",
+   "latency_ms": 1000,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company faces challenges with limited operational history and accumulated deficits, raising doubts about its ability to continue as a going concern.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 360
+  },
+  {
+   "name": "d051e8b9b64e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#854800_2020.htm::section_1",
+   "latency_ms": 2284,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company faces challenges with limited operations and potential losses, raising concerns about its viability as a going concern.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 1988
+  },
+  {
+   "name": "68a4fa87481b.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1273685_2020.htm::section_1",
+   "latency_ms": 1000,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company faces doubts about its ability to continue operations due to recurring losses and insufficient cash resources despite raising some funds recently.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "general"
+   },
+   "raw_len": 365
+  },
+  {
+   "name": "5f76f3a65876.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1666700_2020.htm::section_1",
+   "latency_ms": 2253,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company is splitting into various segments and their separate transactions, highlighting its strategic diversification and separate mergers in different business areas.",
+    "section_type": "business_overview",
+    "specificity": "boilerplate",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 1853
+  },
+  {
+   "name": "41e982c4f2ba.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1564618_2020.htm::section_7",
+   "latency_ms": 2308,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2051
+  },
+  {
+   "name": "a669eca4377d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#896747_2020.htm::section_7",
+   "latency_ms": 1028,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company faces uncertainties regarding its ability to continue operations due to recurring losses and insufficient cash resources despite raising some funds recently.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 377
+  },
+  {
+   "name": "fd3a32188954.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1043000_2020.htm::section_1A",
+   "latency_ms": 1032,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company faces uncertainties and risks related to its operations and financial conditions, including potential challenges with liquidity and debt. These factors may impact future performance and investor confidence.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 426
+  },
+  {
+   "name": "c7393992c81e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1325879_2020.htm::section_1A",
+   "latency_ms": 2122,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company faces significant operational and financial challenges, including accumulated deficits and losses, which raise concerns about its ability to sustain operations and profitability.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "low",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 1742
+  },
+  {
+   "name": "4e5442b3acca.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#923571_2020.htm::section_7",
+   "latency_ms": 2352,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1977
+  },
+  {
+   "name": "4e87054d308d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1724344_2020.htm::section_1",
+   "latency_ms": 2350,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1894
+  },
+  {
+   "name": "0a098d343c7f.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1043000_2020.htm::section_1",
+   "latency_ms": 1008,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company faces challenges with limited operational capacity and financial constraints, raising doubts about its ability to continue as a going concern.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 362
+  },
+  {
+   "name": "c0ebb80b7026.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1165320_2020.htm::section_1A",
+   "latency_ms": 995,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company faces uncertainties regarding its ability to continue operations and financial stability, with concerns about future performance and potential losses.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 370
+  },
+  {
+   "name": "974aec48ff29.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1385799_2020.htm::section_7",
+   "latency_ms": 2314,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1929
+  },
+  {
+   "name": "17a21a3ac89d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1177394_2020.htm::section_7",
+   "latency_ms": 2166,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company faces challenges with limited operations and accumulated deficits, raising concerns about its ability to continue as a going concern.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "low",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 1757
+  },
+  {
+   "name": "4fee995b6eb7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#923571_2020.htm::section_1",
+   "latency_ms": 1002,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company faces doubts about its ability to continue operations due to recurring losses and insufficient cash resources despite raising some funds recently.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 366
+  },
+  {
+   "name": "6533ccd3fe98.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1404655_2020.htm::section_1A",
+   "latency_ms": 1006,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company faces uncertainties regarding its ability to continue operations due to financial and operational challenges, including limited resources and potential future disruptions.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 391
+  },
+  {
+   "name": "ecfa64d77819.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1404655_2020.htm::section_7",
+   "latency_ms": 1009,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company faces uncertainties regarding its ability to continue operations due to recurring losses and insufficient cash resources despite raising some funds recently.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 377
+  },
+  {
+   "name": "08ec6d5f741e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1443669_2020.htm::section_1A",
+   "latency_ms": 1000,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company faces significant challenges in its business operations, including limited resources and potential competition, which could impact its ability to sustain operations and profitability.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 403
+  },
+  {
+   "name": "8c8c04808f8c.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1099219_2020.htm::section_1",
+   "latency_ms": 1006,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company faces doubts about its ability to continue operations due to recurring losses and insufficient cash resources despite raising some funds recently.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 366
+  },
+  {
+   "name": "82720d2c2425.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1165320_2020.htm::section_1",
+   "latency_ms": 1014,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company faces challenges with limited operational history and accumulated deficits, raising doubts about its ability to continue operations despite recent financial efforts.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 385
+  },
+  {
+   "name": "26c374d299a7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1262104_2020.htm::section_7",
+   "latency_ms": 1007,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company faces uncertainties regarding its ability to continue operations due to recurring losses and insufficient cash resources despite raising some funds recently.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 377
+  },
+  {
+   "name": "dd1fb9cee230.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1099219_2020.htm::section_1A",
+   "latency_ms": 1005,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company faces significant economic and operational risks, including potential losses and uncertainty in future performance, which could impact its financial stability and profitability.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 397
+  }
+ ]
+}

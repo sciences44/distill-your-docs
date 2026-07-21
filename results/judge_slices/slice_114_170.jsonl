@@ -1,0 +1,57 @@
+{"id": 114, "arm": "fewshot", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 0}
+{"id": 115, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "describes PQ Group, target is JFrog risk factors"}
+{"id": 116, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "describes PQ Group, target is HubSpot CRM MD&A"}
+{"id": 117, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 118, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 119, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 120, "arm": "student_llama", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "operations not suspended; only dividends/capex reduced"}
+{"id": 121, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 122, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 123, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 124, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 125, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 126, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 127, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 128, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 129, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 130, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 131, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 132, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 133, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 134, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 135, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 136, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 137, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 138, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 139, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 140, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 141, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 142, "arm": "student_llama", "faithful": 1, "thesis": 0, "length_ok": 1, "no_hype": 1}
+{"id": 143, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 144, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 145, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 146, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 147, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 148, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 149, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 150, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 151, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 152, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 153, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 154, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 155, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 156, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 157, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 158, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 159, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 160, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 161, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 162, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 163, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 164, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 165, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 166, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 167, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 168, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 169, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 170, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}

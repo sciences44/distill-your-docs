@@ -1,0 +1,228 @@
+{"id": 0, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "resellers are Tech Solutions customers, not CX business"}
+{"id": 1, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 2, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 3, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 4, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 5, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 6, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "facility owned by Acres, managed by the company"}
+{"id": 7, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 8, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 9, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 10, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 11, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 12, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 13, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 14, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "recovery began June/Q2, not late Q4"}
+{"id": 15, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 16, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "risks are the company's (SYNNEX), not Concentrix's"}
+{"id": 17, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 18, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 19, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "company is not Novartis; Novartis is a collaborator"}
+{"id": 20, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 21, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 22, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 23, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 24, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "relocation due to Acres lease termination, not COVID-19"}
+{"id": 25, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 26, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "interest rate risk not from currency fluctuations"}
+{"id": 27, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 28, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 29, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 30, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "B&B does not do underwriting; Wright exposure claim garbled"}
+{"id": 31, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 32, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 33, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 0, "no_hype": 1, "note": "'inconsistent govt response' unsupported"}
+{"id": 34, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 35, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "COVID reduced, not increased, exposure units"}
+{"id": 36, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 37, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 38, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 39, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 40, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 41, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "'founded by a mission-critical company' garbled/unsupported"}
+{"id": 42, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 43, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "mid-market firms compete with larger-budget rivals, don't have large budgets"}
+{"id": 44, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "structure garbled; PDL is holding co of the two banks"}
+{"id": 45, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 46, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 47, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 48, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 49, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 50, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 51, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 52, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 53, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 54, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 55, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 56, "arm": "base", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "CDMO 'expanding' unsupported; focus shifted to biologics"}
+{"id": 57, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 58, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 59, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 60, "arm": "base", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "CDMO expanding unsupported; focus shifted to biologics"}
+{"id": 61, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 62, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 63, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 64, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 65, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 66, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 67, "arm": "base", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "sold equipment 2011 wrong; offering terminated 2011"}
+{"id": 68, "arm": "base", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "early commercialization claim wrong; clinical-stage, pre-commercial"}
+{"id": 69, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 70, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 71, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 72, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 73, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 74, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 75, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 76, "arm": "base", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "EMEA is existing region, not an expansion"}
+{"id": 77, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 78, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 79, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 80, "arm": "base", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "supply chain risk not in document"}
+{"id": 81, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 82, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 83, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 84, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 85, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 86, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 87, "arm": "base", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "one new segment claimed; doc says two"}
+{"id": 88, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 89, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 90, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 91, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 92, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 93, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 94, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 95, "arm": "base", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "revenue concentrated in few clients, not diverse"}
+{"id": 96, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "describes PQ Group; doc is bank MD&A"}
+{"id": 97, "arm": "fewshot", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "wrong company: doc is a bank, not PQ"}
+{"id": 98, "arm": "fewshot", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 0, "leak": 0, "note": "strong 2019 results unsupported by excerpt"}
+{"id": 99, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "doc is equipment leasing partnership, not PQ"}
+{"id": 100, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "PQ Group summary; doc is iBio biotech CDMO"}
+{"id": 101, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "PQ Group summary; doc is Ring Energy oil MD&A"}
+{"id": 102, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "PQ Group summary; doc is DoorDash MD&A"}
+{"id": 103, "arm": "fewshot", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 0}
+{"id": 104, "arm": "fewshot", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "wrong company name PQ Group leaked from exemplar"}
+{"id": 105, "arm": "fewshot", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "doc is DoorDash; PQ Group name leaked from exemplar"}
+{"id": 106, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "PQ Group summary; doc is GJ Culture education company"}
+{"id": 107, "arm": "fewshot", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 0}
+{"id": 108, "arm": "fewshot", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 0}
+{"id": 109, "arm": "fewshot", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 0}
+{"id": 110, "arm": "fewshot", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 0}
+{"id": 111, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "PQ Group summary; doc is SYKES risk factors"}
+{"id": 112, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "PQ Group summary; doc is food-delivery platform risks"}
+{"id": 113, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "PQ Group summary; doc is bank forward-looking statements"}
+{"id": 114, "arm": "fewshot", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 0}
+{"id": 115, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "describes PQ Group, target is JFrog risk factors"}
+{"id": 116, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "describes PQ Group, target is HubSpot CRM MD&A"}
+{"id": 117, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 118, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 119, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 120, "arm": "student_llama", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "operations not suspended; only dividends/capex reduced"}
+{"id": 121, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 122, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 123, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 124, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 125, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 126, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 127, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 128, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 129, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 130, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 131, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 132, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 133, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 134, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 135, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 136, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 137, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 138, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 139, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 140, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 141, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 142, "arm": "student_llama", "faithful": 1, "thesis": 0, "length_ok": 1, "no_hype": 1}
+{"id": 143, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 144, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 145, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 146, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 147, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 148, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 149, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 150, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 151, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 152, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 153, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 154, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 155, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 156, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 157, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 158, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 159, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 160, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 161, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 162, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 163, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 164, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 165, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 166, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 167, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 168, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 169, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 170, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 171, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 172, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 173, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 174, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 175, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 176, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 177, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 178, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 179, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 180, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 181, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 182, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 183, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 184, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 185, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 186, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 187, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 188, "arm": "teacher", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "Lessor terminated lease; COVID cause unsupported"}
+{"id": 189, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 190, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 191, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 192, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 193, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 194, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 195, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 196, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 197, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 198, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 199, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 200, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 201, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 202, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 203, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 204, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 205, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 206, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 207, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 208, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 209, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 210, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 211, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 212, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 213, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Describes a bank; doc is IT distributor SYNNEX"}
+{"id": 214, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Doc is bank MD&A, not COVID risk factors"}
+{"id": 215, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Doc is COVID risk factors, not MD&A intro"}
+{"id": 216, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "SYNNEX MD&A has no facility closures/capacity cuts"}
+{"id": 217, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Summary describes equipment leasing fund; doc is CDMO risks"}
+{"id": 218, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Summary describes MJ Holdings; doc is leasing partnership"}
+{"id": 219, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Summary describes iBio CDMO; doc is MJ Holdings cannabis"}
+{"id": 220, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Summary describes Northfield Bancorp; doc is iBio biotech"}
+{"id": 221, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Doc is Northfield MD&A results, not risk outline"}
+{"id": 222, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Doc is insurance broker risks; sectors/revenue claims unsupported"}
+{"id": 223, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Doc is COVID risk factors, no FY2019/2020 revenue"}
+{"id": 224, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Summary describes GJ Culture Group; doc is iBio"}
+{"id": 225, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Doc is Item 1 Business of GJ Culture, not MD&A"}
+{"id": 226, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Summary describes Ring Energy; doc is bank MD&A"}
+{"id": 227, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Summary describes DoorDash; doc is Ring Energy"}

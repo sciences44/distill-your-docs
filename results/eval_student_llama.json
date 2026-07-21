@@ -1,0 +1,1071 @@
+{
+ "summary": {
+  "arm": "student",
+  "n": 49,
+  "schema_valid_pct": 95.9,
+  "label_agreement_vs_teacher": {
+   "section_type": 95.7,
+   "specificity": 100.0,
+   "numeric_density": 59.6,
+   "forward_looking": 68.1,
+   "audience_level": 100.0
+  },
+  "macro_avg": 84.7,
+  "latency_p50_ms": 1008,
+  "latency_p90_ms": 1123
+ },
+ "rows": [
+  {
+   "name": "0532a3b8b94f.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1415744_2020.htm::section_1",
+   "latency_ms": 1025,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company has an emerging natural resource business with oil and gas production in Texas and exploration for gold and silver in Nevada.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 329
+  },
+  {
+   "name": "0ad2a3f069e3.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1462418_2020.htm::section_1",
+   "latency_ms": 988,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Altisource is an integrated service provider and marketplace for the real estate and mortgage industries, helping solve their demands.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 326
+  },
+  {
+   "name": "12009a6accd4.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1708035_2020.htm::section_1",
+   "latency_ms": 1016,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "PQ Group Holdings Inc. is a manufacturer of specialty catalysts and chemicals, with a history of innovation and environmental improvements.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 328
+  },
+  {
+   "name": "1220a29c25bd.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1476045_2020.htm::section_7",
+   "latency_ms": 1027,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Chatham Lodging Trust was formed in 2009 as a real estate investment trust, with operations suspended due to the COVID-19 pandemic.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 320
+  },
+  {
+   "name": "1573f751472a.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1080657_2020.htm::section_7",
+   "latency_ms": 1003,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company operates as an internally managed diversified real estate investment trust, investing in commercial real estate assets across multiple states.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 351
+  },
+  {
+   "name": "180461fb4785.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1683695_2020.htm::section_1A",
+   "latency_ms": 985,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's business may be negatively affected by public health crises, such as the COVID-19 pandemic.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 296
+  },
+  {
+   "name": "1aa243497e6d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1724344_2020.htm::section_7",
+   "latency_ms": 983,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "We're an advanced, clinical-stage biopharmaceutical company developing targeted antibacterial products for infections caused by carbapenem-resistant pathogens.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 351
+  },
+  {
+   "name": "1bec9c21c77c.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1828438_2020.htm::section_7",
+   "latency_ms": 958,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company is a blank check formed under Delaware law for a business combination, with plans to use funds from an offering.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 320
+  },
+  {
+   "name": "1d4fc19fdd8d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1770121_2020.htm::section_1",
+   "latency_ms": 984,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company believes in the potential of engineered cells to revolutionize medicine through their in vivo and ex vivo platforms.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 317
+  },
+  {
+   "name": "2bc4ace354b1.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1708035_2020.htm::section_7",
+   "latency_ms": 987,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "We are a global provider of specialty catalysts, chemicals and services with leading supply positions across our portfolio.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 312
+  },
+  {
+   "name": "2d9a19ee1a39.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1710340_2020.htm::section_7",
+   "latency_ms": 969,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "We are a unique pharmaceutical company focused on developing and commercializing innovative pharmaceutical products that fulfill an unmet patient need.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 343
+  },
+  {
+   "name": "2dddb024b908.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1462418_2020.htm::section_7",
+   "latency_ms": 1054,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Altisource is an integrated service provider and marketplace for the real estate and mortgage industries, helping solve their demands through innovative services and technologies.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 368
+  },
+  {
+   "name": "3ecd5806d330.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1781726_2020.htm::section_1",
+   "latency_ms": 986,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "GJ Culture Group US was formed in 2018 to provide educational and cultural services between China and the U.S.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 302
+  },
+  {
+   "name": "3eefcc4a9f37.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1504678_2020.htm::section_7",
+   "latency_ms": 1007,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Loop Industries is a technology company developing sustainable PET plastic and polyester fiber through its own research and development innovation hub.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 343
+  },
+  {
+   "name": "41e982c4f2ba.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1564618_2020.htm::section_7",
+   "latency_ms": 989,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's financial condition and results of operations may differ from forward-looking statements due to various risks and uncertainties.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 339
+  },
+  {
+   "name": "446259b11e19.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1165320_2020.htm::section_7",
+   "latency_ms": 934,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company seeks to be an innovative technology and solution company that converts cannabis plant into medicines, therapies and treatments.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 329
+  },
+  {
+   "name": "456fcaf3e3bd.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1382230_2020.htm::section_7",
+   "latency_ms": 1035,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's business strategy includes growing and improving profitability through customer relationships, transforming into a full service community bank, and employing cost-effective technology.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 394
+  },
+  {
+   "name": "46745e6bc95e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1828438_2020.htm::section_1A",
+   "latency_ms": 880,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "An investment in our securities involves a high degree of risk.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 247
+  },
+  {
+   "name": "4e87054d308d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1724344_2020.htm::section_1",
+   "latency_ms": 1053,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "We are an advanced, clinical-stage biopharmaceutical company focused on discovering and commercializing targeted antibacterial products for infections caused by carbapenem-resistant Acinetobacter.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 388
+  },
+  {
+   "name": "518a1247c70b.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1770121_2020.htm::section_1A",
+   "latency_ms": 1068,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Investing in shares of our common stock involves a high degree of risk due to the company's preclinical-stage biotech status and significant losses.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 340
+  },
+  {
+   "name": "5337022dcc85.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1504678_2020.htm::section_1A",
+   "latency_ms": 982,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company has incurred significant losses since its inception in 2010 and may never achieve profitability.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 299
+  },
+  {
+   "name": "5d662686b9cf.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1724344_2020.htm::section_1A",
+   "latency_ms": 917,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "An investment in shares of our common stock involves a high degree of risk.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 266
+  },
+  {
+   "name": "61df4afc0930.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1683695_2020.htm::section_7",
+   "latency_ms": 1079,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's business has been impacted by the COVID-19 pandemic, but continues to function with adjustments to ensure social distancing and personal protective equipment requirements.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 381
+  },
+  {
+   "name": "656f6d68f8fe.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1382230_2020.htm::section_1",
+   "latency_ms": 1151,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 387
+  },
+  {
+   "name": "673c783c7563.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1476045_2020.htm::section_1A",
+   "latency_ms": 1002,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's business faces many risks, including those related to its financial condition, results of operations, and cash flows.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 315
+  },
+  {
+   "name": "68a4fa87481b.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1273685_2020.htm::section_1",
+   "latency_ms": 1154,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 391
+  },
+  {
+   "name": "6da2c0e68b71.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1080657_2020.htm::section_1",
+   "latency_ms": 1007,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Presidio Property Trust, Inc. is an internally-managed real estate investment trust with a diverse commercial portfolio of office and industrial properties.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 348
+  },
+  {
+   "name": "78536742e996.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1683695_2020.htm::section_1",
+   "latency_ms": 1123,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "International Money Express, Inc. acquired Intermex Holdings II, Inc. in July 2018 and has since changed its name to International Money Express, Inc.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 342
+  },
+  {
+   "name": "7cc18733d96f.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1504678_2020.htm::section_1",
+   "latency_ms": 977,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Loop Industries is a technology company that accelerates the shift toward sustainable PET plastic and polyester fiber by preventing plastic waste.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 338
+  },
+  {
+   "name": "82720d2c2425.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1165320_2020.htm::section_1",
+   "latency_ms": 1001,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "GB Sciences, Inc. is a biopharmaceutical research and cannabinoid-based drug development company with a focus on patented formulations for medical conditions.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 347
+  },
+  {
+   "name": "8323de0d094e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1415744_2020.htm::section_7",
+   "latency_ms": 1072,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's revenue decreased by $11,324 in 2020 due to lower production and lower oil and gas prices.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 295
+  },
+  {
+   "name": "857c8665b4cc.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1710340_2020.htm::section_1A",
+   "latency_ms": 1026,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company operates in a dynamic and rapidly changing environment with numerous risks and uncertainties, including the impact of the COVID-19 pandemic.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 343
+  },
+  {
+   "name": "8e496528422b.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1781726_2020.htm::section_7",
+   "latency_ms": 1145,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "GJ Culture Group US, Inc. is an emerging company providing education and training courses based on classical Chinese studies, organizing China-U.S. international study tours, and promoting cultural events.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 401
+  },
+  {
+   "name": "94c2462b8653.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1462418_2020.htm::section_1A",
+   "latency_ms": 1026,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company faces certain risks related to the COVID-19 pandemic, including disruptions to operations and reduced demand for its services.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 329
+  },
+  {
+   "name": "9743a2a23b47.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1010612_2020.htm::section_1",
+   "latency_ms": 1008,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Sykes Enterprises is a leading global provider of customer experience management services, multichannel demand generation, and digital transformation.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 339
+  },
+  {
+   "name": "9b3894440c3f.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1564618_2020.htm::section_1A",
+   "latency_ms": 967,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's business is affected by various risks, including operational risk, strategic risk, and credit risk.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 297
+  },
+  {
+   "name": "a1d91b0a1726.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1010612_2020.htm::section_7",
+   "latency_ms": 1013,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company provides global customer experience management services to companies and their customers in various regions, including the Americas and EMEA.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 350
+  },
+  {
+   "name": "a586a53c6a0b.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1273685_2020.htm::section_1A",
+   "latency_ms": 1096,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's business has been negatively impacted by the COVID-19 pandemic, leading to increased volatility in GAAP results and potential losses from incorrect estimates of loan yields.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 371
+  },
+  {
+   "name": "a6cff134e1be.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1710340_2020.htm::section_1",
+   "latency_ms": 959,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "We are a pharmaceutical company developing and commercializing innovative pharmaceutical products for unmet patient needs.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 314
+  },
+  {
+   "name": "ab8f8f92865b.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1828438_2020.htm::section_1",
+   "latency_ms": 1047,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Z-Work Acquisition Corp. is a newly formed blank check company focused on identifying high growth-potential, tech-driven targets through its business merger.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 346
+  },
+  {
+   "name": "b63a7a2d53a5.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1010612_2020.htm::section_1A",
+   "latency_ms": 1112,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's business is dependent on key clients, and the loss of a client could have a material adverse effect on its business, financial condition, and results of operations.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 369
+  },
+  {
+   "name": "bb78cf9a299d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1382230_2020.htm::section_1A",
+   "latency_ms": 979,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company is subject to various risks due to the COVID-19 pandemic and its economic consequences.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 290
+  },
+  {
+   "name": "c025a632c861.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1273685_2020.htm::section_7",
+   "latency_ms": 1143,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's business has been disrupted by the COVID-19 pandemic, leading to reduced business revenue, increased unemployment, and significant volatility in market liquidity and fair value of its assets.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 394
+  },
+  {
+   "name": "c0ebb80b7026.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1165320_2020.htm::section_1A",
+   "latency_ms": 1100,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's operations are affected by the COVID-19 pandemic, with a limited operating history and potential risks including economic and market variables outside of their control.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 373
+  },
+  {
+   "name": "c75e27b28e60.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1476045_2020.htm::section_1",
+   "latency_ms": 1002,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Chatham Lodging Trust is a real estate investment trust formed in 2009, with operations conducted through its operating partnership.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 321
+  },
+  {
+   "name": "d038c773d491.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1415744_2020.htm::section_1A",
+   "latency_ms": 968,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company has a limited operating history with significant losses and expects losses to continue for the foreseeable future.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 317
+  },
+  {
+   "name": "d69e8b752a28.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1080657_2020.htm::section_1A",
+   "latency_ms": 1078,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's business has been adversely affected by the COVID-19 pandemic, leading to reduced rental revenue, property closures, and decreased demand for commercial space.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 364
+  },
+  {
+   "name": "f67f55189245.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1708035_2020.htm::section_1A",
+   "latency_ms": 1078,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's operations are exposed to local business risks in different countries, which could have a material adverse effect on its financial condition, results of operations and cash flows.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 377
+  },
+  {
+   "name": "ffd1d7105f08.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1770121_2020.htm::section_7",
+   "latency_ms": 1029,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "We're founded on the belief that engineered cells will be one of the most important transformations in medicine over the next several decades.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 338
+  }
+ ]
+}

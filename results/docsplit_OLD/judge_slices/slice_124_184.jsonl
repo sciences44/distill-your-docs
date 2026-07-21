@@ -1,0 +1,61 @@
+{"id": 124, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "going-concern claims; doc is truckload carrier overview"}
+{"id": 125, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "continue-operations/limited-resources claims unsupported by doc"}
+{"id": 126, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "doc shows growing CRM firm, no going-concern"}
+{"id": 127, "arm": "fewshot", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 0, "note": "limited resources claim about company unsupported"}
+{"id": 128, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "going-concern claims; doc is MetLife business overview"}
+{"id": 129, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "deficits/going-concern claims not in excerpt"}
+{"id": 130, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "going-concern claims not in MEI Pharma excerpt"}
+{"id": 131, "arm": "fewshot", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 0}
+{"id": 132, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 133, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 134, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 135, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 136, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 137, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 138, "arm": "student_llama", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "R&D-mitigated-COVID claim unsupported; COVID hurt results"}
+{"id": 139, "arm": "student_llama", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "potential future risks stated as actual effects"}
+{"id": 140, "arm": "student_llama", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "businesses requiring loan forgiveness garbled/unsupported"}
+{"id": 141, "arm": "student_llama", "faithful": 1, "thesis": 0, "length_ok": 1, "no_hype": 1}
+{"id": 142, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 143, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 144, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 145, "arm": "student_llama", "faithful": 1, "thesis": 0, "length_ok": 1, "no_hype": 1}
+{"id": 146, "arm": "student_llama", "faithful": 1, "thesis": 0, "length_ok": 1, "no_hype": 1}
+{"id": 147, "arm": "student_llama", "faithful": 1, "thesis": 0, "length_ok": 1, "no_hype": 1}
+{"id": 148, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 149, "arm": "student_llama", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "poker focus ended 2012; now specialty finance"}
+{"id": 150, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 151, "arm": "student_llama", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "garbled: calls DowDuPont its own subsidiary"}
+{"id": 152, "arm": "student_llama", "faithful": 1, "thesis": 0, "length_ok": 1, "no_hype": 1}
+{"id": 153, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 154, "arm": "student_llama", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "'to avoid revenues' purpose claim false"}
+{"id": 155, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 156, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 157, "arm": "student_llama", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "doc says 'can be' independent, not absolute"}
+{"id": 158, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 159, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 160, "arm": "student_llama", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "name changed to MICT in 2018, not 2020"}
+{"id": 161, "arm": "student_llama", "faithful": 1, "thesis": 0, "length_ok": 1, "no_hype": 1}
+{"id": 162, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 163, "arm": "student_llama", "faithful": 1, "thesis": 0, "length_ok": 1, "no_hype": 1}
+{"id": 164, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 165, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 166, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 167, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 168, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 169, "arm": "student_llama", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "101 communities is 2020 count, not since 1990"}
+{"id": 170, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 171, "arm": "student_llama", "faithful": 1, "thesis": 0, "length_ok": 1, "no_hype": 1}
+{"id": 172, "arm": "student_llama", "faithful": 1, "thesis": 0, "length_ok": 1, "no_hype": 1}
+{"id": 173, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 174, "arm": "student_llama", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "garbled; ops slowdown didn't cause economic downturn"}
+{"id": 175, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 176, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 177, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 178, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 179, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 180, "arm": "student_llama", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 181, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 182, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 183, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 184, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}

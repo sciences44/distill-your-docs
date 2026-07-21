@@ -1,0 +1,57 @@
+{"id": 57, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 58, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 59, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 60, "arm": "base", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "CDMO expanding unsupported; focus shifted to biologics"}
+{"id": 61, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 62, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 63, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 64, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 65, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 66, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 67, "arm": "base", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "sold equipment 2011 wrong; offering terminated 2011"}
+{"id": 68, "arm": "base", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "early commercialization claim wrong; clinical-stage, pre-commercial"}
+{"id": 69, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 70, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 71, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 72, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 73, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 74, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 75, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 76, "arm": "base", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "EMEA is existing region, not an expansion"}
+{"id": 77, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 78, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 79, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 80, "arm": "base", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "supply chain risk not in document"}
+{"id": 81, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 82, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 83, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 84, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 85, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 86, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 87, "arm": "base", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "one new segment claimed; doc says two"}
+{"id": 88, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 89, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 90, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 91, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 92, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 93, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 94, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 95, "arm": "base", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "revenue concentrated in few clients, not diverse"}
+{"id": 96, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "describes PQ Group; doc is bank MD&A"}
+{"id": 97, "arm": "fewshot", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "wrong company: doc is a bank, not PQ"}
+{"id": 98, "arm": "fewshot", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 0, "leak": 0, "note": "strong 2019 results unsupported by excerpt"}
+{"id": 99, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "doc is equipment leasing partnership, not PQ"}
+{"id": 100, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "PQ Group summary; doc is iBio biotech CDMO"}
+{"id": 101, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "PQ Group summary; doc is Ring Energy oil MD&A"}
+{"id": 102, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "PQ Group summary; doc is DoorDash MD&A"}
+{"id": 103, "arm": "fewshot", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 0}
+{"id": 104, "arm": "fewshot", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "wrong company name PQ Group leaked from exemplar"}
+{"id": 105, "arm": "fewshot", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "doc is DoorDash; PQ Group name leaked from exemplar"}
+{"id": 106, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "PQ Group summary; doc is GJ Culture education company"}
+{"id": 107, "arm": "fewshot", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 0}
+{"id": 108, "arm": "fewshot", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 0}
+{"id": 109, "arm": "fewshot", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 0}
+{"id": 110, "arm": "fewshot", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1, "leak": 0}
+{"id": 111, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "PQ Group summary; doc is SYKES risk factors"}
+{"id": 112, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "PQ Group summary; doc is food-delivery platform risks"}
+{"id": 113, "arm": "fewshot", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "leak": 1, "note": "PQ Group summary; doc is bank forward-looking statements"}

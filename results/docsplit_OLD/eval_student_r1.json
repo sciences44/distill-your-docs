@@ -1,0 +1,1119 @@
+{
+ "summary": {
+  "arm": "student",
+  "n": 50,
+  "schema_valid_pct": 100.0,
+  "label_agreement_vs_teacher": {
+   "section_type": 98.0,
+   "specificity": 72.0,
+   "numeric_density": 72.0,
+   "forward_looking": 60.0,
+   "audience_level": 48.0
+  },
+  "macro_avg": 70.0,
+  "latency_p50_ms": 1228,
+  "latency_p90_ms": 1466
+ },
+ "rows": [
+  {
+   "name": "2a45adeaf5f9.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1321741_2020.htm::section_1",
+   "latency_ms": 1245,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This text describes the company's incorporation, initial public offering, operations as an externally managed BDC, treatment as a RIC under US federal income tax law, and its structure as both an investment company and a fund administrator.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 436
+  },
+  {
+   "name": "624864500492.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1582982_2020.htm::section_1",
+   "latency_ms": 1386,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "MTBC provides healthcare IT solutions called Software-as-a-Service (SaaS), including revenue cycle management, practice management, electronic health record (EHR), business intelligence, telehealth, patient experience management, and complementary services for high-performance groups. These services aim to improve patient care and collections while reducing administrative burdens.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 579
+  },
+  {
+   "name": "b7ab38da97b1.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#896747_2020.htm::section_1",
+   "latency_ms": 1231,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "American Bio Medica Corporation was incorporated in 1986 and again in 1992. The company manufactures and sells lateral flow immunoassay tests for drug detection in urine and oral fluid. Its products are US-based and competitive against Chinese counterparts.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 447
+  },
+  {
+   "name": "8145f69558b2.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#860413_2020.htm::section_1A",
+   "latency_ms": 1138,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This excerpt details the company's risks, including regulatory and compliance challenges increased by recent events like the financial crisis and technological changes. It also notes subjectivity in determining risk placement due to category organization.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "general"
+   },
+   "raw_len": 433
+  },
+  {
+   "name": "8029dc491d5e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1037868_2020.htm::section_1",
+   "latency_ms": 1167,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This excerpt describes AMETEK's corporate structure, operations in various industries, technological capabilities, manufacturing efficiency, and management team. It outlines key business strategies focused on growing sales and improving financial performance.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 455
+  },
+  {
+   "name": "a91f70c153c1.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1325879_2020.htm::section_1",
+   "latency_ms": 1258,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company has transitioned from clinical development to commercialization following FDA approval for its product FOTIVDA. This approval was granted in the US for renal cell carcinoma patients with relapsed disease, supported by multiple clinical trials, and it includes plans to expand commercialization through partnerships.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 526
+  },
+  {
+   "name": "08284e32d764.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1037868_2020.htm::section_7",
+   "latency_ms": 1091,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This document discusses AMETTK's financial condition and results of operations, highlighting impacts from the COVID-19 pandemic and discussing specific transactions and cost reductions made in response to that situation.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 413
+  },
+  {
+   "name": "b2e4c8a7b2b9.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1703157_2020.htm::section_1A",
+   "latency_ms": 1195,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This excerpt details risks related to the COVID-19 pandemic, including operational disruptions, product delays, and supply chain issues. It also addresses potential impacts on financial condition due to reduced consumer demand and operational challenges.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 445
+  },
+  {
+   "name": "c615e4ea3832.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1769663_2020.htm::section_1A",
+   "latency_ms": 1432,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The document discusses how the COVID-19 pandemic has negatively impacted the company's financial condition and results of operations. It details the economic dislocation caused by lockdowns in the US, resulting in higher unemployment and lower bank stocks. The company also mentions being a participating lender in the Paycheck Protection Program (PPP) and notes potential risks from the PPP program.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 594
+  },
+  {
+   "name": "7644eaf0fdf7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1718108_2020.htm::section_1A",
+   "latency_ms": 1095,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This text describes a company's financial position and risk factors, including limited operating history, significant net losses despite recent profitability, and challenges in clinical development and commercialization.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 414
+  },
+  {
+   "name": "038b6d5ee424.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1501570_2020.htm::section_1A",
+   "latency_ms": 1385,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This excerpt details the risks associated with Veritex's business operations, focusing on its concentration in Texas and reliance on loans primarily issued to borrowers there. It highlights exposure to economic downturns affecting real estate sectors in those areas and mentions COVID-19 as a significant risk factor due to government measures and societal impacts.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 552
+  },
+  {
+   "name": "2e5e9e7829a5.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#79282_2020.htm::section_1A",
+   "latency_ms": 1161,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This excerpt details risks associated with the COVID-19 pandemic, including potential impacts on business operations due to customer behavior changes, delays in cash payments, travel restrictions, and the need for alternative working arrangements.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 438
+  },
+  {
+   "name": "0bdd99052548.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1769663_2020.htm::section_7",
+   "latency_ms": 1266,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section discusses Pioneer Bancorp's financial condition, focusing on net interest income as the primary source of revenue. It also covers provision for loan losses, non-interest income streams like banking fees and wealth management services, and detailed analysis of non-interest expense items.",
+    "section_type": "financial_analysis",
+    "specificity": "boilerplate",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 485
+  },
+  {
+   "name": "57c3bcfb6d76.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1099219_2020.htm::section_7",
+   "latency_ms": 1161,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This excerpt from MetLife's annual report discusses their financial condition and results of operations, highlighting performance measures like adjusted premiums and fees that changed significantly despite the COVID-19 Pandemic, while noting a decline in investment yields.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 473
+  },
+  {
+   "name": "cd339a632ebe.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#19745_2020.htm::section_7",
+   "latency_ms": 1228,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section discusses Chesapeake Utilities' financial condition and results from operations to discontinued operations, discusses the impact of COVID-19 on their business during 2020, and outlines future plans for regulatory assets related to natural gas distribution.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 469
+  },
+  {
+   "name": "518a1247c70b.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1770121_2020.htm::section_1A",
+   "latency_ms": 1257,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This excerpt details the company's financial status as a preclinical-stage biotech firm with significant losses since inception and expectations for future commercialization. It highlights risks including limited operating history, high risks during product development, and the need for additional capital.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 501
+  },
+  {
+   "name": "78536742e996.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1683695_2020.htm::section_1",
+   "latency_ms": 1495,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "International Money Express, Inc. merged with Intermex Holdings II, Inc. forming its core business operations through subsidiaries. The company operates as a money remittance service provider focused on the LAC corridor and expanded services to Africa and Asia. Its services are available in over 100,000 sending and paying agents across 50 states and 13 provinces.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 562
+  },
+  {
+   "name": "1296ac9dafa4.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1011570_2020.htm::section_1",
+   "latency_ms": 1199,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "Knoll Inc. provides commercial and residential furniture accessories, including textiles, felt, and leather. It focuses on two markets: office and lifestyle. The company reports its business through reportable segments, with corporate costs included.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 446
+  },
+  {
+   "name": "67d56f902e29.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1425355_2020.htm::section_1",
+   "latency_ms": 1304,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "Mill City Ventures III is a development-stage company focused on promoting a proprietary poker game online and into casinos. It became a BDC in 2013 and later withdrew its election due to regulatory requirements. Currently, the business involves providing short-term finance on an opportunistic basis.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 491
+  },
+  {
+   "name": "690184854723.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1346302_2020.htm::section_7",
+   "latency_ms": 1396,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This section discusses Xeris Pharmaceuticals' financial condition and results of operations, focusing on their specialty in developing innovative formulations for injectable and infusible therapies. It highlights their current focus on commercializing the Gvoke\u00ae product for diabetes-related severe hypoglycemia treatment and exploring further applications, including collaboration projects with top pharmaceutical companies.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 622
+  },
+  {
+   "name": "c7591ae7aeb4.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1666700_2020.htm::section_7",
+   "latency_ms": 1211,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This section discusses the company's financial condition and results of operations, including its working capital, cash reserves, and liquidity strategies. It also covers significant transactions like the Nutrition & Biosciences merger and the $7.3 billion special cash payment made to DuPont.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 491
+  },
+  {
+   "name": "f67266c9c8e5.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#9326_2020.htm::section_1",
+   "latency_ms": 1512,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Balchem Corporation was incorporated in 1967 and focuses on developing, manufacturing, distributing, and marketing specialty performance ingredients and products for various markets. The company recently restructured its reportable segments to align with its strategic focus on health and nutrition, which has been achieved through strategic allocation and investment. It operates as a one-stop solutions provider for beverage and dairy product development.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "general"
+   },
+   "raw_len": 645
+  },
+  {
+   "name": "3c6cf9fe779d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1609258_2020.htm::section_7",
+   "latency_ms": 1084,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section discusses management's outlook for the company's financial condition, highlighting net losses and operational challenges raised by the recent fiscal years. It also outlines a plan to acquire additional leases through equity funding.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 445
+  },
+  {
+   "name": "18e07005f1fa.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#812152_2020.htm::section_1",
+   "latency_ms": 1160,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "Ridgefield Acquisition Corp. was incorporated in 2006, filed Articles of Merger to sell assets to JOT Automation, and later became a shell company due to no revenues from a patent.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 377
+  },
+  {
+   "name": "84883c54d383.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#882835_2020.htm::section_7",
+   "latency_ms": 1176,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This document discusses the company's financial condition and results of operations, emphasizing growth through acquisitions and continuous improvement. It details their accounting policies in compliance with GAAP and addresses significant uncertainties in areas like accounts receivable collectibility.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 493
+  },
+  {
+   "name": "dacc7efea2b8.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1321741_2020.htm::section_1A",
+   "latency_ms": 999,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This section outlines the principal risk factors associated with an investment in the company, including economic risks like market conditions and credit availability.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "general"
+   },
+   "raw_len": 345
+  },
+  {
+   "name": "46ec3461b286.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#56978_2020.htm::section_1A",
+   "latency_ms": 1514,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This excerpt discusses how the semiconductor industry's performance could be affected by macroeconomic conditions and the COVID-19 pandemic. It highlights that while the cycle can be independent of the general economy, fluctuations in demand for semiconductors might have a direct impact on the company's business. The document also notes that the effects of the pandemic are limited because future demand forecasting is difficult.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 622
+  },
+  {
+   "name": "2a9966802d44.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#69633_2020.htm::section_1A",
+   "latency_ms": 1233,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This excerpt details risks related to the COVID-19 pandemic, including business closures, unemployment, and supply chain disruptions in the Dominican Republic. It also addresses potential impacts on customers and suppliers due to reduced demand for security products and parts materials.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 478
+  },
+  {
+   "name": "af6c7835352e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#80035_2020.htm::section_1",
+   "latency_ms": 1143,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This text describes Preformed Line Products Company's role as an international designer and manufacturer of products related to energy, communications, and cable systems. It outlines their primary offerings and explains their global market presence.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "general"
+   },
+   "raw_len": 440
+  },
+  {
+   "name": "d051e8b9b64e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#854800_2020.htm::section_1",
+   "latency_ms": 1295,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This text describes MICT's corporate structure as a Delaware corporation formed in 2002, changed names multiple times through acquisitions, and now focuses on its financial technology business centered in China. It outlines the company's current operations primarily driven by the acquisition of Intermediate Financial Technology.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 526
+  },
+  {
+   "name": "68a4fa87481b.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1273685_2020.htm::section_1",
+   "latency_ms": 1131,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This section defines the commonly used terms in the annual report, including those from the company's defined terms and subsidiaries. It explains the different types of securities like ABS, Agency ARMs, and CMBS.",
+    "section_type": "business_overview",
+    "specificity": "boilerplate",
+    "numeric_density": "low",
+    "forward_looking": "none",
+    "audience_level": "general"
+   },
+   "raw_len": 395
+  },
+  {
+   "name": "5f76f3a65876.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1666700_2020.htm::section_1",
+   "latency_ms": 1357,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This text describes DuPont's formation as a Delaware corporation in 2015, its history with The Dow Chemical Company and E.I. du Pont de Nemours Inc., the completion of material science business separations through spin-offs, agriculture business separations via Corteva, and the establishment of its global innovation leader status.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 531
+  },
+  {
+   "name": "41e982c4f2ba.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1564618_2020.htm::section_7",
+   "latency_ms": 1293,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section discusses the company's financial condition and results of operations in conjunction with the consolidated financial statements. It includes a cautionary note regarding forward-looking statements about future results, risks, and uncertainties. The text also outlines possible factors that could impact the company's financial performance.",
+    "section_type": "financial_analysis",
+    "specificity": "boilerplate",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "general"
+   },
+   "raw_len": 542
+  },
+  {
+   "name": "a669eca4377d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#896747_2020.htm::section_7",
+   "latency_ms": 1204,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This section discusses management's analysis of financial condition, focusing on how the COVID-19 pandemic impacted sales from fiscal 2020. It highlights the absence of Covid-19 test sales until later in May 2020 due to supply shortages.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 427
+  },
+  {
+   "name": "fd3a32188954.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1043000_2020.htm::section_1A",
+   "latency_ms": 1236,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This excerpt outlines potential risks facing the company, including impacts from the COVID-19 pandemic, liquidity issues due to debt defaults or compliance failures, financial challenges related to high-interest rates, and operational uncertainties like attrition or resource shortages.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 477
+  },
+  {
+   "name": "c7393992c81e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1325879_2020.htm::section_1A",
+   "latency_ms": 1283,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company has sustained significant operating losses and faces risks related to its financial position and need for additional capital. It currently lacks commercialization milestones for its clinical-stage pharmaceutical product FOTIVDA and expects continued significant expenses despite some profitability prospects due to accumulated deficits.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 542
+  },
+  {
+   "name": "4e5442b3acca.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#923571_2020.htm::section_7",
+   "latency_ms": 1245,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This section discusses financial condition, focusing on revenue growth driven by increased Brokerage revenue and average miles per tractor. Operating income improved significantly with a higher operating ratio, while profitability was enhanced due to these factors. The company is continuing its driver-centric initiatives and has recently launched the Variant platform.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 570
+  },
+  {
+   "name": "4e87054d308d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1724344_2020.htm::section_1",
+   "latency_ms": 1716,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company is an advanced biopharmaceutical focused on developing targeted antibacterial products for serious infections caused by multidrug-resistant pathogens. Its lead product candidate, SUL-DUR, is an IV combination of \u03b2-lactam antibiotics and a novel \u03b2-lactamase inhibitor for pneumonia and bloodstream infections against carbapen- resistant Acinetobacter baumannii. The company recently registered two clinical trials: one for SUL-DUR in 2021 and another for zoliflodacin in 2019.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 679
+  },
+  {
+   "name": "0a098d343c7f.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1043000_2020.htm::section_1",
+   "latency_ms": 1323,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "Capital Senior Living Corporation is a US company focused on senior housing communities, operating in 22 states with a total capacity of approximately 13,000 residents. The company has supplemented its strategy with the S.I.N.G. approach to enhance performance and growth.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 469
+  },
+  {
+   "name": "c0ebb80b7026.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1165320_2020.htm::section_1A",
+   "latency_ms": 1263,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This section outlines risks associated with the company's operations and industry, including potential impacts from COVID-19 related travel restrictions and challenges in developing or maintaining intellectual property for medical grade cannabis. It also notes the limited operating history which affects future performance evaluation.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 519
+  },
+  {
+   "name": "974aec48ff29.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1385799_2020.htm::section_7",
+   "latency_ms": 1220,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section discusses the company's financial condition and operating performance, highlighting risks related to funding for R&D, equipment, marketing, and regulatory approval. It also notes subjectivity due to forward-looking statements and potential reliance on patents.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 470
+  },
+  {
+   "name": "17a21a3ac89d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1177394_2020.htm::section_7",
+   "latency_ms": 1133,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section discusses SYNNEX's financial condition and results of operations, including forward-looking statements about future trends and developments. It covers various risk factors that could impact the company's performance.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 426
+  },
+  {
+   "name": "4fee995b6eb7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#923571_2020.htm::section_1",
+   "latency_ms": 1466,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company is one of the largest asset-based truckload carriers in the US by revenue, generating over $1.7 billion in operating profit for 2020. It provides services primarily in the eastern half of the country, organized into two reportable segments: asset-based truckload and brokerage. The service offerings include tractors and trailers with specific capacities.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 566
+  },
+  {
+   "name": "6533ccd3fe98.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1404655_2020.htm::section_1A",
+   "latency_ms": 1203,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This excerpt details the risks associated with investing in the company, including those from the COVID-19 pandemic and potential changes due to the ongoing health crisis. It also mentions company-specific impacts like operational disruptions and price adjustments.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 456
+  },
+  {
+   "name": "ecfa64d77819.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1404655_2020.htm::section_7",
+   "latency_ms": 1189,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This document discusses the company's financial condition and results of operations, focusing on its CRM Platform and competitive advantages in mid-market B2B sales. It details the platform's features, growth factors, revenue increases, and net losses.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 452
+  },
+  {
+   "name": "08ec6d5f741e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1443669_2020.htm::section_1A",
+   "latency_ms": 1170,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This excerpt details risks associated with the company's business, including intense competition and potential technological disadvantages from key competitors. It also highlights challenges in developing new products due to limited resources and the need for rapid technological adaptation.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 482
+  },
+  {
+   "name": "8c8c04808f8c.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1099219_2020.htm::section_1",
+   "latency_ms": 1216,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "MetLife provides insurance and financial services across various segments globally. The company holds leading positions in its US-based businesses and expects continued growth from its Next Horizon strategy focusing on free cash flow, operational efficiency, and competitive differentiation.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 487
+  },
+  {
+   "name": "82720d2c2425.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1165320_2020.htm::section_1",
+   "latency_ms": 1100,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This excerpt describes GB Sciences' business model as a biopharmaceutical research and development company focused on cannabinoid therapies for medical conditions. It details their history through name changes and corporate structure alterations.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 443
+  },
+  {
+   "name": "26c374d299a7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1262104_2020.htm::section_7",
+   "latency_ms": 1169,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This document discusses the company's financial condition and results from operations, highlighting four clinical-stage drug candidates focused on cancer treatment. It outlines the commercialization process through licensing agreements with KKC and shared profit sharing models between stakeholders.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 496
+  },
+  {
+   "name": "dd1fb9cee230.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1099219_2020.htm::section_1A",
+   "latency_ms": 1139,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This excerpt details various risks that could affect MetLife's operations and financial performance. It covers economic conditions like unemployment and inflation, public health issues such as pandemics, and interest rate risks.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "general"
+   },
+   "raw_len": 413
+  }
+ ]
+}

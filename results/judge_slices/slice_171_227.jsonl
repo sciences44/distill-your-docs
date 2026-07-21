@@ -1,0 +1,57 @@
+{"id": 171, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 172, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 173, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 174, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 175, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 176, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 177, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 178, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 179, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 180, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 181, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 182, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 183, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 184, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 185, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 186, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 187, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 188, "arm": "teacher", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "Lessor terminated lease; COVID cause unsupported"}
+{"id": 189, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 190, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 191, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 192, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 193, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 194, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 195, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 196, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 197, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 198, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 199, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 200, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 201, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 202, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 203, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 204, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 205, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 206, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 207, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 208, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 209, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 210, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 211, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 212, "arm": "teacher", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 213, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Describes a bank; doc is IT distributor SYNNEX"}
+{"id": 214, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Doc is bank MD&A, not COVID risk factors"}
+{"id": 215, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Doc is COVID risk factors, not MD&A intro"}
+{"id": 216, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "SYNNEX MD&A has no facility closures/capacity cuts"}
+{"id": 217, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Summary describes equipment leasing fund; doc is CDMO risks"}
+{"id": 218, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Summary describes MJ Holdings; doc is leasing partnership"}
+{"id": 219, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Summary describes iBio CDMO; doc is MJ Holdings cannabis"}
+{"id": 220, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Summary describes Northfield Bancorp; doc is iBio biotech"}
+{"id": 221, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Doc is Northfield MD&A results, not risk outline"}
+{"id": 222, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Doc is insurance broker risks; sectors/revenue claims unsupported"}
+{"id": 223, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Doc is COVID risk factors, no FY2019/2020 revenue"}
+{"id": 224, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Summary describes GJ Culture Group; doc is iBio"}
+{"id": 225, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Doc is Item 1 Business of GJ Culture, not MD&A"}
+{"id": 226, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Summary describes Ring Energy; doc is bank MD&A"}
+{"id": 227, "arm": "negcontrol", "faithful": 0, "thesis": 0, "length_ok": 1, "no_hype": 1, "note": "Summary describes DoorDash; doc is Ring Energy"}

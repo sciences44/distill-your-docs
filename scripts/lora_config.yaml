@@ -1,0 +1,5 @@
+# Paper-mirroring LoRA parameters: rank 32 (their QLoRA config), on a 4-bit base = QLoRA.
+lora_parameters:
+  rank: 32
+  scale: 20.0
+  dropout: 0.0

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+# extracted article texts stay local (copyright): the repo ships the build script + URL manifest
+data/corpus/
+data/teacher_r1/
+data/teacher_llama/
+data/mlx_r1/
+data/mlx_llama/
+adapters_*/
+.DS_Store
+data/mlx_*_docsplit_OLD/

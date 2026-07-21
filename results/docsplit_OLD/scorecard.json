@@ -1,0 +1,117 @@
+{
+ "corpus": "edgar-corpus 2020/test, 250 docs (sections 1/1A/7), split 175/25/50",
+ "judge": {
+  "student": {
+   "n_judged": 50,
+   "faithful": 0.66,
+   "thesis": 1.0,
+   "length_ok": 1.0,
+   "no_hype": 1.0
+  },
+  "base": {
+   "n_judged": 47,
+   "faithful": 0.81,
+   "thesis": 0.98,
+   "length_ok": 0.98,
+   "no_hype": 0.98
+  },
+  "fewshot": {
+   "n_judged": 35,
+   "faithful": 0.29,
+   "thesis": 0.4,
+   "length_ok": 1.0,
+   "no_hype": 1.0,
+   "leak_count": 20
+  },
+  "student_llama": {
+   "n_judged": 49,
+   "faithful": 0.8,
+   "thesis": 0.76,
+   "length_ok": 1.0,
+   "no_hype": 1.0
+  },
+  "teacher": {
+   "n_judged": 50,
+   "faithful": 0.98,
+   "thesis": 1.0,
+   "length_ok": 1.0,
+   "no_hype": 1.0
+  },
+  "negcontrol": {
+   "n_judged": 15,
+   "faithful": 0.0,
+   "thesis": 0.07,
+   "length_ok": 1.0,
+   "no_hype": 1.0,
+   "faithful_count": 0
+  }
+ },
+ "evals": {
+  "student": {
+   "arm": "student",
+   "n": 50,
+   "schema_valid_pct": 100.0,
+   "label_agreement_vs_teacher": {
+    "section_type": 98.0,
+    "specificity": 72.0,
+    "numeric_density": 72.0,
+    "forward_looking": 60.0,
+    "audience_level": 48.0
+   },
+   "macro_avg": 70.0,
+   "latency_p50_ms": 1228,
+   "latency_p90_ms": 1466
+  },
+  "base": {
+   "arm": "base",
+   "n": 50,
+   "schema_valid_pct": 94.0,
+   "label_agreement_vs_teacher": {
+    "section_type": 48.9,
+    "specificity": 59.6,
+    "numeric_density": 25.5,
+    "forward_looking": 38.3,
+    "audience_level": 46.8
+   },
+   "macro_avg": 43.8,
+   "latency_p50_ms": 731,
+   "latency_p90_ms": 1077
+  },
+  "fewshot": {
+   "arm": "fewshot",
+   "n": 50,
+   "schema_valid_pct": 70.0,
+   "label_agreement_vs_teacher": {
+    "section_type": 45.7,
+    "specificity": 22.9,
+    "numeric_density": 31.4,
+    "forward_looking": 31.4,
+    "audience_level": 48.6
+   },
+   "macro_avg": 36.0,
+   "latency_p50_ms": 1028,
+   "latency_p90_ms": 2350
+  },
+  "student_llama": {
+   "arm": "student",
+   "n": 50,
+   "schema_valid_pct": 96.0,
+   "label_agreement_vs_teacher": {
+    "section_type": 91.8,
+    "specificity": 100.0,
+    "numeric_density": 65.3,
+    "forward_looking": 65.3,
+    "audience_level": 100.0
+   },
+   "macro_avg": 84.5,
+   "latency_p50_ms": 1013,
+   "latency_p90_ms": 1111
+  }
+ },
+ "composite_usable": {
+  "student": 0.66,
+  "student_llama": 0.77,
+  "base": 0.76,
+  "fewshot": 0.2
+ }
+}

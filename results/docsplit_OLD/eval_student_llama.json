@@ -1,0 +1,1106 @@
+{
+ "summary": {
+  "arm": "student",
+  "n": 50,
+  "schema_valid_pct": 96.0,
+  "label_agreement_vs_teacher": {
+   "section_type": 91.8,
+   "specificity": 100.0,
+   "numeric_density": 65.3,
+   "forward_looking": 65.3,
+   "audience_level": 100.0
+  },
+  "macro_avg": 84.5,
+  "latency_p50_ms": 1013,
+  "latency_p90_ms": 1111
+ },
+ "rows": [
+  {
+   "name": "2a45adeaf5f9.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1321741_2020.htm::section_1",
+   "latency_ms": 1035,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company was incorporated in Delaware in 2005 and operates as a business development company with external management.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 313
+  },
+  {
+   "name": "624864500492.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1582982_2020.htm::section_1",
+   "latency_ms": 950,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "MTBC is a healthcare IT company providing cloud-based solutions to healthcare providers and hospitals.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 292
+  },
+  {
+   "name": "b7ab38da97b1.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#896747_2020.htm::section_1",
+   "latency_ms": 971,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "American Bio Medica Corporation manufactures lateral flow immunoassay tests and other products for drug detection in urine and oral fluid.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 328
+  },
+  {
+   "name": "8145f69558b2.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#860413_2020.htm::section_1A",
+   "latency_ms": 933,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's business is subject to various risks and uncertainties, including regulatory and compliance risks.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 296
+  },
+  {
+   "name": "8029dc491d5e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1037868_2020.htm::section_1",
+   "latency_ms": 1052,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "AMETEK is a leading global manufacturer of electronic instruments and electromechanical devices with operations in North America, Europe, Asia and South America.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 350
+  },
+  {
+   "name": "a91f70c153c1.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1325879_2020.htm::section_1",
+   "latency_ms": 979,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "We're an oncology-focused biopharmaceutical company with a commercial and clinical development stage product, FOTIVDA.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 307
+  },
+  {
+   "name": "08284e32d764.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1037868_2020.htm::section_7",
+   "latency_ms": 1130,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "AMETEK's operations were affected by global and industry economic factors, but the company's strategic diversification and focus on investment in research and development helped mitigate any potential impact of the COVID-19 pandemic.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 423
+  },
+  {
+   "name": "b2e4c8a7b2b9.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1703157_2020.htm::section_1A",
+   "latency_ms": 1042,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The COVID-19 pandemic has impacted our business operations, leading to reduced consumer demand, supply chain disruptions, and delays in planning.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 336
+  },
+  {
+   "name": "c615e4ea3832.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1769663_2020.htm::section_1A",
+   "latency_ms": 1013,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The COVID-19 pandemic has caused significant economic dislocation in the US, with businesses requiring remote work and loan forgiveness.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 327
+  },
+  {
+   "name": "7644eaf0fdf7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1718108_2020.htm::section_1A",
+   "latency_ms": 1048,
+   "schema_ok": false,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Investing in our common stock involves a high degree of risk and may result in loss of all or part of your investment.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "accumulated_deficit",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 325
+  },
+  {
+   "name": "038b6d5ee424.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1501570_2020.htm::section_1A",
+   "latency_ms": 992,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Veritex's business is concentrated in Texas, with a high degree of risk due to lack of geographic diversification.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 298
+  },
+  {
+   "name": "2e5e9e7829a5.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#79282_2020.htm::section_1A",
+   "latency_ms": 964,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The COVID-19 pandemic poses significant risks to our business, including disruptions to customers and suppliers.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 303
+  },
+  {
+   "name": "0bdd99052548.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1769663_2020.htm::section_7",
+   "latency_ms": 1068,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Pioneer Bancorp's financial condition and results of operations are discussed in this section, including net interest income, provision for loan losses, and non-interest income.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 370
+  },
+  {
+   "name": "57c3bcfb6d76.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1099219_2020.htm::section_7",
+   "latency_ms": 924,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "MetLife is a leading financial services company providing insurance, annuities, and employee benefits.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 294
+  },
+  {
+   "name": "cd339a632ebe.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#19745_2020.htm::section_7",
+   "latency_ms": 1080,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 377
+  },
+  {
+   "name": "518a1247c70b.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1770121_2020.htm::section_1A",
+   "latency_ms": 980,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Investing in shares of our common stock involves a high degree of risk and may result in significant losses.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 300
+  },
+  {
+   "name": "78536742e996.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1683695_2020.htm::section_1",
+   "latency_ms": 999,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "International Money Express, Inc. acquired Intermex Holdings II, and is now a combined company with its operations.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 305
+  },
+  {
+   "name": "1296ac9dafa4.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1011570_2020.htm::section_1",
+   "latency_ms": 1108,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Knoll is a leading global manufacturer of commercial and residential furniture, accessories, lighting, and coverings, with a diverse portfolio responding to evolving trends and performing throughout business cycles.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 404
+  },
+  {
+   "name": "67d56f902e29.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1425355_2020.htm::section_1",
+   "latency_ms": 1005,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Mill City Ventures III is a Minnesota corporation focused on promoting a proprietary poker game online and into casinos and entertainment facilities.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 339
+  },
+  {
+   "name": "690184854723.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1346302_2020.htm::section_7",
+   "latency_ms": 1042,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Xeris Pharmaceuticals is a specialty pharma company delivering innovative solutions for administering therapies via its XeriSol and XeriJect platforms.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 343
+  },
+  {
+   "name": "c7591ae7aeb4.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1666700_2020.htm::section_7",
+   "latency_ms": 1015,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Dow Chemical Company and E. I. du Pont de Nemours and Company merged to form DowDuPont, a subsidiary of DowDuPont.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 306
+  },
+  {
+   "name": "f67266c9c8e5.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#9326_2020.htm::section_1",
+   "latency_ms": 1111,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Balchem Corporation is a one-stop solutions provider for beverage and dairy product development needs, with a revised reportable segment structure to align with its strategic focus on health and nutrition.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 394
+  },
+  {
+   "name": "3c6cf9fe779d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1609258_2020.htm::section_7",
+   "latency_ms": 906,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company has experienced net losses and is actively seeking to acquire producing and non-producing leases.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 307
+  },
+  {
+   "name": "18e07005f1fa.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#812152_2020.htm::section_1",
+   "latency_ms": 1040,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Ridgefield Acquisition Corp. was originally incorporated in 1983 and has suspended operations since July 2000 to avoid revenues.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 317
+  },
+  {
+   "name": "84883c54d383.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#882835_2020.htm::section_7",
+   "latency_ms": 918,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company is a diversified technology firm with businesses designing and developing software and engineered products.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 312
+  },
+  {
+   "name": "dacc7efea2b8.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1321741_2020.htm::section_1A",
+   "latency_ms": 963,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's business is affected by various risks, including market conditions and volatility in the capital markets.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 303
+  },
+  {
+   "name": "46ec3461b286.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#56978_2020.htm::section_1A",
+   "latency_ms": 1012,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The semiconductor industry's cycle is independent of the general economy, but global economic conditions may impact demand for semiconductor units and capital equipment.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 360
+  },
+  {
+   "name": "2a9966802d44.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#69633_2020.htm::section_1A",
+   "latency_ms": 1106,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's business has been adversely affected by the COVID-19 pandemic, leading to a decline in demand for its products, supply chain disruptions, and potential impairment charges.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 376
+  },
+  {
+   "name": "af6c7835352e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#80035_2020.htm::section_1",
+   "latency_ms": 1241,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The Preformed Line Products Company is an international designer and manufacturer of products and systems employed in the construction and maintenance of overhead, ground-mounted and underground networks for the energy, telecommunication, cable operators, information (data communication) and other similar industries.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 510
+  },
+  {
+   "name": "d051e8b9b64e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#854800_2020.htm::section_1",
+   "latency_ms": 1120,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "MICT is a Delaware corporation formed in 2002, with its corporate name changed to MICT after the completion of the Acquisition in 2020.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 331
+  },
+  {
+   "name": "68a4fa87481b.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1273685_2020.htm::section_1",
+   "latency_ms": 986,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "New York Mortgage Trust, Inc. refers to a company with various subsidiaries and financial statements that include various terms and definitions.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 333
+  },
+  {
+   "name": "5f76f3a65876.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1666700_2020.htm::section_1",
+   "latency_ms": 1088,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "DuPont is a Delaware corporation formed in 2015 for an all-stock merger of equals transactions between Dow Chemical and E. I. du Pont de Nemours and Company.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 346
+  },
+  {
+   "name": "41e982c4f2ba.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1564618_2020.htm::section_7",
+   "latency_ms": 991,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's financial condition and results of operations should be read in conjunction with the consolidated financial statements and notes.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 340
+  },
+  {
+   "name": "a669eca4377d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#896747_2020.htm::section_7",
+   "latency_ms": 968,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's sales were positively impacted by Covid-19 tests, but it was negatively impacted by price competitiveness and supply shortages.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 334
+  },
+  {
+   "name": "fd3a32188954.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1043000_2020.htm::section_1A",
+   "latency_ms": 969,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's business involves various risks and uncertainties, including the COVID-19 pandemic and liquidity issues.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 302
+  },
+  {
+   "name": "c7393992c81e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1325879_2020.htm::section_1A",
+   "latency_ms": 982,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company has incurred significant operating losses since inception and expects to continue to incur significant expenses for the foreseeable future.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 343
+  },
+  {
+   "name": "4e5442b3acca.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#923571_2020.htm::section_7",
+   "latency_ms": 1075,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Total revenue for 2020 increased by $34.7 million to $1.7 billion, driven by a 23.1% increase in Brokerage revenue.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 306
+  },
+  {
+   "name": "4e87054d308d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1724344_2020.htm::section_1",
+   "latency_ms": 899,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "We're developing targeted antibacterial products for serious infections caused by multidrug-resistant pathogens.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 309
+  },
+  {
+   "name": "0a098d343c7f.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1043000_2020.htm::section_1",
+   "latency_ms": 1013,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Capital Senior Living Corporation provides senior housing communities in the US, operating 101 communities since 1990.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 308
+  },
+  {
+   "name": "c0ebb80b7026.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1165320_2020.htm::section_1A",
+   "latency_ms": 1081,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's operations were affected by the COVID-19 pandemic, with a limited operating history and high risk of losing all or part of an investment.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 342
+  },
+  {
+   "name": "974aec48ff29.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1385799_2020.htm::section_7",
+   "latency_ms": 906,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company discusses its business and operations, highlighting risks and uncertainties.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 279
+  },
+  {
+   "name": "17a21a3ac89d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1177394_2020.htm::section_7",
+   "latency_ms": 1057,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "SYNNEX and Concentrix's performance during the past two fiscal years was influenced by various factors, including market trends, competition, and economic conditions.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 359
+  },
+  {
+   "name": "4fee995b6eb7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#923571_2020.htm::section_1",
+   "latency_ms": 1133,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "We are a large asset-based truckload carrier in the US with $1.7 billion in total revenue in 2020, focusing on scaling and improving services.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 334
+  },
+  {
+   "name": "6533ccd3fe98.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1404655_2020.htm::section_1A",
+   "latency_ms": 1085,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company's business has been impacted by the COVID-19 pandemic, with operations and operations slowed, leading to economic downturns and increased market volatility.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 360
+  },
+  {
+   "name": "ecfa64d77819.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1404655_2020.htm::section_7",
+   "latency_ms": 978,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "We provide a cloud-based CRM Platform that enables companies to attract, engage, and delight customers throughout their lives.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 318
+  },
+  {
+   "name": "08ec6d5f741e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1443669_2020.htm::section_1A",
+   "latency_ms": 1026,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company faces significant competition and expects to face increasing competition in many aspects of its business, which could cause its operating results to suffer.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 359
+  },
+  {
+   "name": "8c8c04808f8c.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1099219_2020.htm::section_1",
+   "latency_ms": 1005,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "MetLife is a leading financial services company with diverse businesses, including insurance, annuities, and asset management.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 318
+  },
+  {
+   "name": "82720d2c2425.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1165320_2020.htm::section_1",
+   "latency_ms": 963,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "GB Sciences is a biopharmaceutical research and cannabinoid-based drug development company with a diverse portfolio of intellectual property.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 330
+  },
+  {
+   "name": "26c374d299a7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1262104_2020.htm::section_7",
+   "latency_ms": 1027,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company is a late-stage pharmaceutical firm focused on cancer treatments, with four clinical-stage candidates and a pipeline built through licensing and partnerships.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 359
+  },
+  {
+   "name": "dd1fb9cee230.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1099219_2020.htm::section_1A",
+   "latency_ms": 906,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "MetLife faces various risks that may impact its global economy and financial markets.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 269
+  }
+ ]
+}

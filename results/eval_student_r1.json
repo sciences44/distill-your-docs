@@ -1,0 +1,1097 @@
+{
+ "summary": {
+  "arm": "student",
+  "n": 49,
+  "schema_valid_pct": 100.0,
+  "label_agreement_vs_teacher": {
+   "section_type": 95.9,
+   "specificity": 83.7,
+   "numeric_density": 81.6,
+   "forward_looking": 49.0,
+   "audience_level": 49.0
+  },
+  "macro_avg": 71.8,
+  "latency_p50_ms": 1241,
+  "latency_p90_ms": 1550
+ },
+ "rows": [
+  {
+   "name": "05c31f738e58.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1177394_2020.htm::section_1",
+   "latency_ms": 1606,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This company is a Fortune 200 corporation focused on technology distribution and systems design integration for the industry. It recently separated its customer experience services business, which included providing outsourced services to enterprises like value-added resellers and corporate ones, and now operates as an independent entity under CNXC. The company restructured its business segments to focus on Technology Solutions and Concentrix separately.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 657
+  },
+  {
+   "name": "13bf4e6ee95e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1703489_2020.htm::section_7",
+   "latency_ms": 993,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This section discusses the company's financial condition, focusing on investment growth in lending and human capital while addressing interest rate risk.",
+    "section_type": "financial_analysis",
+    "specificity": "boilerplate",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "general"
+   },
+   "raw_len": 337
+  },
+  {
+   "name": "15cf80d303f7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1493225_2020.htm::section_1A",
+   "latency_ms": 1230,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This report identifies risks related to the COVID-19 pandemic, including potential financial losses from reduced demand, increased unemployment leading to higher loan delinquencies, operational changes like operating hours adjustments, and challenges with PPP loan funding.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 467
+  },
+  {
+   "name": "17a21a3ac89d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1177394_2020.htm::section_7",
+   "latency_ms": 1454,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This excerpt introduces Item 7 of the annual report, which discusses SYNNEX's financial condition and results of operations. It defines Part I-Item 7 as Management's Discussion and Analysis (MD&A) section, intended to identify significant factors influencing the company's performance. The text also notes that forward-looking statements are subject to risks and uncertainties.",
+    "section_type": "financial_analysis",
+    "specificity": "boilerplate",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 562
+  },
+  {
+   "name": "1b88338f6926.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1420720_2020.htm::section_1A",
+   "latency_ms": 1333,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This excerpt discusses risk factors specific to the company's business, including potential impacts from COVID-19 on operations, liquidity, and financial markets. It also notes that the company may face challenges due to government interventions like the CARES Act, although no significant threat is anticipated at this point.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 520
+  },
+  {
+   "name": "1de22db89fb2.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1450335_2020.htm::section_7",
+   "latency_ms": 1145,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section discusses the company's financial position and results of operations, noting its formation as a business-essential technology equipment acquisition platform. It covers competitive factors, investment objectives, and industry overview.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 440
+  },
+  {
+   "name": "1f830fde6c1f.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1456857_2020.htm::section_7",
+   "latency_ms": 1225,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section discusses MJ Holdings' financial condition, focusing on its operations in Las Vegas for growing marijuana. It details two main properties: one managed by Acres Cultivation LLC, the other purchased in January 2019 for additional cultivation.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 453
+  },
+  {
+   "name": "263cced0d31c.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1420720_2020.htm::section_1",
+   "latency_ms": 1402,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company is a biotech CDMO focused on developing novel products for fibrotic diseases, cancers, and infectious diseases. It uses its proprietary technologies and the FastPharming System to enhance speed-to-clinic and enable R&D applications like 3D-bioprinting. The business segment operates through a subsidiary iBio CDMO LLC.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 529
+  },
+  {
+   "name": "2be2d883d7bc.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1493225_2020.htm::section_7",
+   "latency_ms": 1049,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section discusses the company's financial condition, focusing on asset growth from an acquisition of Victory State Bank, loan growth rates, and equity reward activity.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 363
+  },
+  {
+   "name": "2e5e9e7829a5.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#79282_2020.htm::section_1A",
+   "latency_ms": 1179,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section outlines risks associated with the COVID-19 pandemic, including potential impacts on customer behavior, payment delays, operational disruptions from quarantines, and challenges posed by remote working arrangements or difficulties in meeting obligations.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 457
+  },
+  {
+   "name": "374fcd7808e7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1450335_2020.htm::section_1A",
+   "latency_ms": 1047,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This section outlines how COVID-19 could affect the company's revenue recognition and credit losses, requiring an evaluation of necessary disclosures. It emphasizes that the partnership may face risks if the pandemic continues.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 413
+  },
+  {
+   "name": "391ec9edf33b.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1420720_2020.htm::section_7",
+   "latency_ms": 1176,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This section discusses financial condition, focusing on revenue from a biotech CDMO organization using their proprietary FastPharming System. It covers different platforms like CDMO services, therapeutics development, vaccine candidates, and research products.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 458
+  },
+  {
+   "name": "3ecd5806d330.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1781726_2020.htm::section_1",
+   "latency_ms": 1329,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "GJ Culture Group US is a Nevada corporation focused on providing educational services based on classical Chinese studies. It targets China-U.S. international study tours, cultural events, and educational training for both Chinese and American partners. The company has early market development but estimates substantial growth driven by increasing global interest in China and expanding demographics.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 592
+  },
+  {
+   "name": "41e982c4f2ba.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1564618_2020.htm::section_7",
+   "latency_ms": 1280,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This excerpt is from the Management's Discussion and Analysis section of a company's Annual Report on Form 10-K, which should be read in conjunction with the actual financial statements. It provides a cautionary note regarding forward-looking statements and their risks.",
+    "section_type": "financial_analysis",
+    "specificity": "boilerplate",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 462
+  },
+  {
+   "name": "530ee5e14aee.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1384195_2020.htm::section_7",
+   "latency_ms": 1408,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This section discusses Ring's financial condition and results, focusing on its exploration and production activities affected by the COVID-19 pandemic. It highlights adverse developments including operational disruptions from shutdowns and well curtailings until June, followed by production recovery starting in late Q4. The text also addresses future impacts due to ongoing health issues.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "expert"
+   },
+   "raw_len": 588
+  },
+  {
+   "name": "5af3b4148390.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1792789_2020.htm::section_7",
+   "latency_ms": 1216,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This section discusses our financial condition and results of operations, highlighting a technology-enabled local logistics platform that enhances merchant services like Marketplace and Drive. It outlines key metrics such as Total Orders and non-GAAP financial measures used by the company.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "substantial",
+    "audience_level": "expert"
+   },
+   "raw_len": 486
+  },
+  {
+   "name": "5b8b8f2b93ab.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1177394_2020.htm::section_1A",
+   "latency_ms": 1379,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section outlines various risks facing Concentrix, including those from its relationship with MiTAC Holdings Corporation, industry-specific challenges, supplier disruptions, product quality issues, competitive conditions, and environmental factors. It also mentions that while the company strives to control expenses, unexpected revenue shortfalls may still occur due to these challenges.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 576
+  },
+  {
+   "name": "6eac64c5843d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1384195_2020.htm::section_1A",
+   "latency_ms": 1219,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This section outlines risks related to the company's operations and strategy, including uncertainties about horizontal drilling techniques and the acquisition of producing properties. It highlights that a substantial percentage of their proved properties are undeveloped, increasing the risk of failure.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "expert"
+   },
+   "raw_len": 495
+  },
+  {
+   "name": "73675a978943.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1450335_2020.htm::section_1",
+   "latency_ms": 1088,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This text describes Commonwealth Income & Growth Fund VII, LP's formation, its role in acquiring equipment, and the company's investment objectives for annual cash distributions.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 377
+  },
+  {
+   "name": "7644eaf0fdf7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1718108_2020.htm::section_1A",
+   "latency_ms": 1241,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section outlines risks associated with investing in Novartis' common stock, including potential financial losses, significant net losses despite earning $59.3 million recently, and ongoing challenges in clinical development, intellectual property, and operational efficiency.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 474
+  },
+  {
+   "name": "7b2bff8627b7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1792789_2020.htm::section_1A",
+   "latency_ms": 1171,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This section outlines risks associated with investing in the company's business, including difficulties in operating history, potential net losses, growth challenges, legal claims, compliance costs, and adverse effects from public health threats.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 437
+  },
+  {
+   "name": "85d02d3ddcac.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1723089_2020.htm::section_1",
+   "latency_ms": 1232,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "ChampionX Corporation is a global leader in chemistry solutions and engineered equipment for oil and gas production. It focuses on improving lives through customer advocacy, operating principles include being driven to improve, and has five strategic priorities aligned with its operating principles.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "expert"
+   },
+   "raw_len": 494
+  },
+  {
+   "name": "8e496528422b.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1781726_2020.htm::section_7",
+   "latency_ms": 1408,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This excerpt from GJ Culture Group US' annual report introduces itself as an emerging company focused on providing educational services based on classical Chinese studies. It describes its operations involving international study tours, cultural events, and art fairs in classical Chinese studies. The text also outlines intentions to become a professional service institution committed to cultural exchange.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 598
+  },
+  {
+   "name": "962c780109a0.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1456857_2020.htm::section_1A",
+   "latency_ms": 1103,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This excerpt details the company's financial report, focusing on risks related to its business and industry development stage, limited operating history, and potential challenges in cultivating cannabis products.",
+    "section_type": "risk_factors",
+    "specificity": "boilerplate",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 391
+  },
+  {
+   "name": "969f6d86e12e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1456857_2020.htm::section_1",
+   "latency_ms": 1229,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "MJ Holdings provides cannabis cultivation management through joint ventures and acquisitions, focusing on growing infrastructure like facilities and cultivating plants in Las Vegas. The company recently relocated many of its assets due to COVID-19 and is now using its accumulated land to enhance cultivation capabilities.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 521
+  },
+  {
+   "name": "9743a2a23b47.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1010612_2020.htm::section_1",
+   "latency_ms": 1440,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "Sykes Enterprises provides global customer experience management services, including full lifecycle solutions and digital transformation capabilities across various industries. The company operates through a SDs group focused on RPA, self-service, and AI, alongside enterprise support services in several regions. It recently acquired RPA provider Symphony Ventures Ltd and invested in AI through XSell Technologies, Inc.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 610
+  },
+  {
+   "name": "9b3894440c3f.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1564618_2020.htm::section_1A",
+   "latency_ms": 1349,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section outlines significant risks associated with investing in the Company's common stock. It includes operational risks like technological system failures and cybersecurity breaches, strategic risks related to growth and acquisition strategies, credit risk from loans, interest rate risk from currency fluctuations, liquidity risk from capital maintenance, and legal compliance risks.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 582
+  },
+  {
+   "name": "a09b21cc002a.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1718108_2020.htm::section_1",
+   "latency_ms": 1642,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The company is a clinical-stage immuno-oncology firm focused on developing therapies targeting the immunosuppressive tumor microenvironment (TME). It uses its expertise in immunology and oncology to design programs that coordinate both innate and adaptive arms of the immune system. Key initiatives include NZV930 and SRF617, which aim to reduce adenosine production within the TME, while SRF388 targets IL-27 to enhance tumor immunity.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 632
+  },
+  {
+   "name": "a1d91b0a1726.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1010612_2020.htm::section_7",
+   "latency_ms": 1296,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This excerpt is from the annual report's Management's Discussion and Analysis section, which compares financial condition and results between years. It discusses how the company differentiates customer experience management services across multiple operating regions and provides examples of its business model involving RPA, AI, and enterprise support services.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "substantial",
+    "audience_level": "expert"
+   },
+   "raw_len": 558
+  },
+  {
+   "name": "a4c05ec5058d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1384195_2020.htm::section_1",
+   "latency_ms": 1459,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Ring Energy operates as a Nevada corporation focused on oil and natural gas development in Texas and New Mexico. It targets primary formations in the Permian Basin, including Northwest Shelf and Basin platforms, with specific leasehold acreage positions and well interests disclosed for December 2020. The company highlights its growth-oriented mission centered on sustainable returns through strategic operations and financial management.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 638
+  },
+  {
+   "name": "b4a3b667095d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#79282_2020.htm::section_1",
+   "latency_ms": 1407,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "Brown & Brown is a diversified insurance agency that operates primarily in property, casualty, and employee benefits areas. It provides customers with quality insurance contracts and customized services like underwriting, claims management, and risk reduction tools. The company focuses on eliminating its exposure to underwriting risks through operations outside of The Wright Insurance Group LLC.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 590
+  },
+  {
+   "name": "b63a7a2d53a5.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1010612_2020.htm::section_1A",
+   "latency_ms": 1142,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This excerpt from the annual report includes forward-looking statements, which are based on current expectations and may vary significantly. The text also mentions risks related to key clients and heavy reliance on computer technologies.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "expert"
+   },
+   "raw_len": 429
+  },
+  {
+   "name": "b8959d2383d5.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1653247_2020.htm::section_1A",
+   "latency_ms": 1191,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This section outlines principal risk factors for investors, emphasizing potential harms like financial losses, operational disruptions from bad restaurants, brand impairment due to growth issues or service provider problems, data breaches, developmental risks, and compliance requirements.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 473
+  },
+  {
+   "name": "be7879e715f5.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1703489_2020.htm::section_1A",
+   "latency_ms": 1587,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "The COVID-19 pandemic has negatively impacted the global economy, including United States economy and local economy, by disrupting operations and leading to financial losses for Bank and Mortgage World. Customers' financial distress has affected loan portability, collateral values, and increased risk recognition due to reduced activity. Government responses have been inconsistent, with some businesses closing entirely or significantly decreasing revenues. The company's business operations may be disrupted further.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 710
+  },
+  {
+   "name": "bf3adea14742.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1653247_2020.htm::section_1",
+   "latency_ms": 1354,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "Waitr Holdings Inc. operates an online ordering technology platform called Waitr, which connects restaurants, drivers, and diners across the US. The company focuses its business with a restaurant-first philosophy, providing differentiated services to enhance restaurants' consumer base. It has created software platforms designed for this purpose.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 536
+  },
+  {
+   "name": "c63b5582a0e1.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#79282_2020.htm::section_7",
+   "latency_ms": 1550,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section discusses how COVID-19 is impacting business activity globally, including reducing volume from new customers and increasing exposure units for existing ones. It highlights that while company revenues have grown steadily since 1993, there have been occasional declines, particularly in 2009. The text also mentions non-GAAP measures like 'Organic Revenue' which track commissions directly sold, excluding profit-sharing contingent commissions.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "some",
+    "audience_level": "expert"
+   },
+   "raw_len": 644
+  },
+  {
+   "name": "c7d6a6b000d7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1653247_2020.htm::section_7",
+   "latency_ms": 1049,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section discusses Waitr's financial condition, revenue growth, and strategic initiatives like switching to an independent contractor model and expanding into new delivery services.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 383
+  },
+  {
+   "name": "cfaf4cc4c501.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1729637_2020.htm::section_7",
+   "latency_ms": 1597,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "CocoLuv Inc.'s plan includes two phases: Phase I aims to complete a $150,000 offering and develop a business relationship with a manufacturer/supplier while seeking additional companies for services. Phase II intends to raise an additional $250,000 using marketing efforts across salons. The company focuses on reaching many cities via social media and may hire consultants to upgrade their website.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 599
+  },
+  {
+   "name": "d35cff307029.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1493225_2020.htm::section_1",
+   "latency_ms": 1249,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section explains that the annual report contains forward-looking statements, which can be identified by certain words. These statements are based on current beliefs and subject to uncertainties. The text outlines potential risks and factors that could impact the company's performance.",
+    "section_type": "business_overview",
+    "specificity": "boilerplate",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "general"
+   },
+   "raw_len": 473
+  },
+  {
+   "name": "d6c4cccbaf05.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1729637_2020.htm::section_1",
+   "latency_ms": 1288,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "CocoLuv Inc. is an early-stage company planning to develop into an online retailer using Virgin Coconut Oil. It intends to create a product line of 5 hair care items base on coconut oil's benefits. The company has not earned any revenues yet but is seeking additional funding.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 466
+  },
+  {
+   "name": "ddfddd2ab85a.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1723089_2020.htm::section_7",
+   "latency_ms": 1092,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "ChampionX discusses its management's discussion and analysis of financial condition and results, focusing on oil and gas technologies. It re-evaluates reportable segments following a merger transaction.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "expert"
+   },
+   "raw_len": 397
+  },
+  {
+   "name": "e27927a22d3f.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1792789_2020.htm::section_1",
+   "latency_ms": 1309,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "DoorDash was founded by a mission-critical company focused on growing local economies through merchant services. The company leverages its local logistics platform to connect merchants with consumers, enabling them to fulfill needs effortlessly. It offers products designed to meet individual demands, enhancing efficiency and competitiveness.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 533
+  },
+  {
+   "name": "e44c07d50d47.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1800667_2020.htm::section_1A",
+   "latency_ms": 1198,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "Investing in JFrog Artifactory involves high risk due to business growth, system management issues, revenue sustainability concerns, market competition, product development challenges, and potential impacts from external factors like the global coronavirus outbreak.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 450
+  },
+  {
+   "name": "ecfa64d77819.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1404655_2020.htm::section_7",
+   "latency_ms": 1203,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section discusses the company's financial condition and results of operations, highlighting forward-looking statements and risks associated with its business model, which focuses on mid-market businesses with large budgets. It outlines the company's CRM Platform as a cloud-based solution platform.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 494
+  },
+  {
+   "name": "ed6c1d1e8cb0.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1703489_2020.htm::section_1",
+   "latency_ms": 1361,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "PDL Community Bancorp is a subsidiary of Ponce Bank Mutual Holding Company, a savings association, and Mortgage World Bankers, Inc. It operates as a financial holding company with its cash flow dependent on earnings from investments and dividends from its own savings associations. The company utilizes premises of these entities to hire employees and may hire additional staff.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "none",
+    "audience_level": "general"
+   },
+   "raw_len": 566
+  },
+  {
+   "name": "f279be37d541.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1723089_2020.htm::section_1A",
+   "latency_ms": 1243,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "This section outlines risks related to the company's business, including potential fluctuations in crude oil and natural gas prices which could impact drilling activities, profitability, and financial stability. It also mentions cyclical nature of the industry experiencing downturns due to global events.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "substantial",
+    "audience_level": "expert"
+   },
+   "raw_len": 494
+  },
+  {
+   "name": "f5bd9c7963a9.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1800667_2020.htm::section_7",
+   "latency_ms": 970,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section discusses JFrog's financial condition, revenue generation from customers outside the US, and their business model aligned with customer growth.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 349
+  },
+  {
+   "name": "f7a4e5039dc3.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1718108_2020.htm::section_7",
+   "latency_ms": 1116,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "This section discusses financial condition, focusing on developing clinical-stage immuno-oncology therapies using biological pathway knowledge. It highlights ongoing challenges like patient resistance to therapies and the need for broader immune system engagement.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 464
+  },
+  {
+   "name": "fcd9aac5a12f.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1310114_2020.htm::section_7",
+   "latency_ms": 1204,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "ServiceSource discusses its financial condition and results, highlighting geographically diverse revenue streams from its top clients. The text emphasizes factors affecting performance such as revenue loss from key clients and discusses the implementation cycle after which solutions are provided.",
+    "section_type": "financial_analysis",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 490
+  }
+ ]
+}

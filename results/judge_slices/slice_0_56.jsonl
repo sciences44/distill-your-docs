@@ -1,0 +1,57 @@
+{"id": 0, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "resellers are Tech Solutions customers, not CX business"}
+{"id": 1, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 2, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 3, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 4, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 5, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 6, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "facility owned by Acres, managed by the company"}
+{"id": 7, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 8, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 9, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 10, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 11, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 12, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 13, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 14, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "recovery began June/Q2, not late Q4"}
+{"id": 15, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 16, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "risks are the company's (SYNNEX), not Concentrix's"}
+{"id": 17, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 18, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 19, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "company is not Novartis; Novartis is a collaborator"}
+{"id": 20, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 21, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 22, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 23, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 24, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "relocation due to Acres lease termination, not COVID-19"}
+{"id": 25, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 26, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "interest rate risk not from currency fluctuations"}
+{"id": 27, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 28, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 29, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 30, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "B&B does not do underwriting; Wright exposure claim garbled"}
+{"id": 31, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 32, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 33, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 0, "no_hype": 1, "note": "'inconsistent govt response' unsupported"}
+{"id": 34, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 35, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "COVID reduced, not increased, exposure units"}
+{"id": 36, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 37, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 38, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 39, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 40, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 41, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "'founded by a mission-critical company' garbled/unsupported"}
+{"id": 42, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 43, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "mid-market firms compete with larger-budget rivals, don't have large budgets"}
+{"id": 44, "arm": "student", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "structure garbled; PDL is holding co of the two banks"}
+{"id": 45, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 46, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 47, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 48, "arm": "student", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 49, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 50, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 51, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 52, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 53, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 54, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 55, "arm": "base", "faithful": 1, "thesis": 1, "length_ok": 1, "no_hype": 1}
+{"id": 56, "arm": "base", "faithful": 0, "thesis": 1, "length_ok": 1, "no_hype": 1, "note": "CDMO 'expanding' unsupported; focus shifted to biologics"}

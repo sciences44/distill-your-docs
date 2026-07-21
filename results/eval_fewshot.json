@@ -1,0 +1,733 @@
+{
+ "summary": {
+  "arm": "fewshot",
+  "n": 49,
+  "schema_valid_pct": 42.9,
+  "label_agreement_vs_teacher": {
+   "section_type": 28.6,
+   "specificity": 90.5,
+   "numeric_density": 33.3,
+   "forward_looking": 47.6,
+   "audience_level": 61.9
+  },
+  "macro_avg": 52.4,
+  "latency_p50_ms": 2353,
+  "latency_p90_ms": 2389
+ },
+ "rows": [
+  {
+   "name": "05c31f738e58.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1177394_2020.htm::section_1",
+   "latency_ms": 2357,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2107
+  },
+  {
+   "name": "13bf4e6ee95e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1703489_2020.htm::section_7",
+   "latency_ms": 1113,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "PQ Group Holdings Inc. expanded its operations and entered into new partnerships, including selling two business segments: Performance Materials and Performance Chemicals. The company emphasized its commitment to environmental and sustainability goals, highlighting its role in advancing global demand trends.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 527
+  },
+  {
+   "name": "15cf80d303f7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1493225_2020.htm::section_1A",
+   "latency_ms": 1073,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "PQ Group Holdings Inc. faced economic disruptions due to the pandemic, including reduced business operations and financial impacts. The company's response included adjustments to business practices and financial strategies.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 441
+  },
+  {
+   "name": "17a21a3ac89d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1177394_2020.htm::section_7",
+   "latency_ms": 1128,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "SYNNEX reported strong financial results in 2019, with improved performance and operational efficiency. The company's management discussed strategic initiatives and financial conditions in the annual report, highlighting its growth and market position.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 477
+  },
+  {
+   "name": "1b88338f6926.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1420720_2020.htm::section_1A",
+   "latency_ms": 2362,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1940
+  },
+  {
+   "name": "1de22db89fb2.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1450335_2020.htm::section_7",
+   "latency_ms": 1253,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "PQ Group Holdings Inc. operates as an integrated global supplier of specialty catalysts and chemicals. The company recently sold two business segments: Performance Materials for $650 million (completed in 2020) and Performance Chemicals for $1.1 billion (expected completion in 2021). Its products focus on environmental improvements, consumer goods enhancement, and sustainability.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "general"
+   },
+   "raw_len": 599
+  },
+  {
+   "name": "1f830fde6c1f.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1456857_2020.htm::section_7",
+   "latency_ms": 2389,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1976
+  },
+  {
+   "name": "263cced0d31c.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1420720_2020.htm::section_1",
+   "latency_ms": 2401,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2009
+  },
+  {
+   "name": "2be2d883d7bc.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1493225_2020.htm::section_7",
+   "latency_ms": 2465,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1982
+  },
+  {
+   "name": "2e5e9e7829a5.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#79282_2020.htm::section_1A",
+   "latency_ms": 2363,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2101
+  },
+  {
+   "name": "374fcd7808e7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1450335_2020.htm::section_1A",
+   "latency_ms": 2253,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1994
+  },
+  {
+   "name": "391ec9edf33b.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1420720_2020.htm::section_7",
+   "latency_ms": 1372,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "PQ Group Holdings Inc., formed through acquisitions in 2016 and IPO in 2017, operates as an integrated global supplier of specialty catalysts and chemicals. The company recently sold two business segments: Performance Materials for $650 million (completed in 2020) and Performance Chemicals for $1.1 billion (expected completion in 2021). Its products focus on environmental improvements, consumer goods enhancement, and sustainability.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "general"
+   },
+   "raw_len": 653
+  },
+  {
+   "name": "3ecd5806d330.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1781726_2020.htm::section_1",
+   "latency_ms": 2380,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2064
+  },
+  {
+   "name": "41e982c4f2ba.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1564618_2020.htm::section_7",
+   "latency_ms": 2364,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2047
+  },
+  {
+   "name": "530ee5e14aee.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1384195_2020.htm::section_7",
+   "latency_ms": 1245,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "PQ Group Holdings Inc. operates as an integrated global supplier of specialty catalysts and chemicals. The company recently sold two business segments: Performance Materials for $650 million (completed in 2020) and Performance Chemicals for $1.1 billion (expected completion in 2021). Its products focus on environmental improvements, consumer goods enhancement, and sustainability.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 600
+  },
+  {
+   "name": "5af3b4148390.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1792789_2020.htm::section_7",
+   "latency_ms": 1263,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "PQ Group Holdings Inc. operates as an integrated global supplier of specialty catalysts and chemicals. The company recently sold two business segments: Performance Materials for $650 million (completed in 2020) and Performance Chemicals for $1.1 billion (expected completion in 2021). Its products focus on environmental improvements, consumer goods enhancement, and sustainability.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 600
+  },
+  {
+   "name": "5b8b8f2b93ab.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1177394_2020.htm::section_1A",
+   "latency_ms": 2357,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2085
+  },
+  {
+   "name": "6eac64c5843d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1384195_2020.htm::section_1A",
+   "latency_ms": 2317,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "A significant portion of our proved reserves is undeveloped, raising uncertainty about future oil or gas production. This highlights the risks associated with drilling and seismic data processing.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "high",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 1907
+  },
+  {
+   "name": "73675a978943.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1450335_2020.htm::section_1",
+   "latency_ms": 2365,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1963
+  },
+  {
+   "name": "7644eaf0fdf7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1718108_2020.htm::section_1A",
+   "latency_ms": 1145,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "PQ Group Holdings Inc. is a clinical-stage biopharmaceutical company with a limited operating history, facing significant losses and future uncertainties. The company has spent substantial time and resources on clinical trials and development, but expects to continue operating in the future.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 517
+  },
+  {
+   "name": "7b2bff8627b7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1792789_2020.htm::section_1A",
+   "latency_ms": 1129,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "PQ Group Holdings Inc. faced challenges with limited operating history and potential future risks, including a material weakness in internal controls. The company's performance was affected by factors like net losses and competition, but it managed to grow in subsequent years.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 495
+  },
+  {
+   "name": "85d02d3ddcac.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1723089_2020.htm::section_1",
+   "latency_ms": 2363,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2118
+  },
+  {
+   "name": "8e496528422b.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1781726_2020.htm::section_7",
+   "latency_ms": 1331,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "PQ Group Holdings Inc., formed through acquisitions in 2016 and IPO in 2017, operates as an integrated global supplier of specialty catalysts and chemicals. The company recently sold two business segments: Performance Materials for $650 million (completed in 2020) and Performance Chemicals for $1.1 billion (expected completion in 2021). Its products focus on environmental improvements, consumer goods enhancement, and sustainability.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 654
+  },
+  {
+   "name": "962c780109a0.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1456857_2020.htm::section_1A",
+   "latency_ms": 2146,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The company faces challenges in its operations and potential failures in its business segments, raising concerns about its financial and operational stability.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "low",
+    "forward_looking": "none",
+    "audience_level": "informed"
+   },
+   "raw_len": 1691
+  },
+  {
+   "name": "969f6d86e12e.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1456857_2020.htm::section_1",
+   "latency_ms": 2380,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2059
+  },
+  {
+   "name": "9743a2a23b47.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1010612_2020.htm::section_1",
+   "latency_ms": 1072,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "SYKES is a global leader in customer experience management and digital transformation, expanding its service offerings across multiple regions and providing cost-effective solutions to enhance customer service and brand loyalty.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 446
+  },
+  {
+   "name": "9b3894440c3f.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1564618_2020.htm::section_1A",
+   "latency_ms": 1112,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The document outlines various risks affecting the company, including operational, strategic, credit, interest rate, liquidity, and compliance risks. It highlights the importance of understanding these risks in the context of the company's financial position.",
+    "section_type": "risk_factors",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "substantial",
+    "audience_level": "informed"
+   },
+   "raw_len": 478
+  },
+  {
+   "name": "a09b21cc002a.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1718108_2020.htm::section_1",
+   "latency_ms": 2393,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1832
+  },
+  {
+   "name": "a1d91b0a1726.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1010612_2020.htm::section_7",
+   "latency_ms": 2370,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1764
+  },
+  {
+   "name": "a4c05ec5058d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1384195_2020.htm::section_1",
+   "latency_ms": 2379,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2051
+  },
+  {
+   "name": "b4a3b667095d.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#79282_2020.htm::section_1",
+   "latency_ms": 1104,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "The document discusses the company's insurance operations, including their involvement in the National Flood Insurance Program and their segment divisions into different business segments. It highlights their strategies in insurance and their industry overview on premium pricing and segment information.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 522
+  },
+  {
+   "name": "b63a7a2d53a5.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1010612_2020.htm::section_1A",
+   "latency_ms": 1254,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 0,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "PQ Group Holdings Inc. operates as an integrated global supplier of specialty catalysts and chemicals. The company recently sold two business segments: Performance Materials for $650 million (completed in 2020) and Performance Chemicals for $1.1 billion (expected completion in 2021). Its products focus on environmental improvements, consumer goods enhancement, and sustainability.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 600
+  },
+  {
+   "name": "b8959d2383d5.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1653247_2020.htm::section_1A",
+   "latency_ms": 1253,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "PQ Group Holdings Inc. operates as an integrated global supplier of specialty catalysts and chemicals. The company recently sold two business segments: Performance Materials for $650 million (completed in 2020) and Performance Chemicals for $1.1 billion (expected completion in 2021). Its products focus on environmental improvements, consumer goods enhancement, and sustainability.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 600
+  },
+  {
+   "name": "be7879e715f5.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1703489_2020.htm::section_1A",
+   "latency_ms": 2347,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2035
+  },
+  {
+   "name": "bf3adea14742.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1653247_2020.htm::section_1",
+   "latency_ms": 2348,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2182
+  },
+  {
+   "name": "c63b5582a0e1.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#79282_2020.htm::section_7",
+   "latency_ms": 2370,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2090
+  },
+  {
+   "name": "c7d6a6b000d7.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1653247_2020.htm::section_7",
+   "latency_ms": 2379,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1946
+  },
+  {
+   "name": "cfaf4cc4c501.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1729637_2020.htm::section_7",
+   "latency_ms": 2353,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2031
+  },
+  {
+   "name": "d35cff307029.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1493225_2020.htm::section_1",
+   "latency_ms": 1258,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 0,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "PQ Group Holdings Inc. operates as an integrated global supplier of specialty catalysts and chemicals. The company recently sold two business segments: Performance Materials for $650 million (completed in 2020) and Performance Chemicals for $1.1 billion (expected completion in 2021). Its products focus on environmental improvements, consumer goods enhancement, and sustainability.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 600
+  },
+  {
+   "name": "d6c4cccbaf05.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1729637_2020.htm::section_1",
+   "latency_ms": 2454,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2067
+  },
+  {
+   "name": "ddfddd2ab85a.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1723089_2020.htm::section_7",
+   "latency_ms": 2377,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1961
+  },
+  {
+   "name": "e27927a22d3f.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1792789_2020.htm::section_1",
+   "latency_ms": 1066,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 1,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 0,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "DoorDash expanded its business by integrating a local logistics platform, enabling merchants to thrive in a convenience-driven economy while supporting consumers through convenience-driven delivery and customer service.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 437
+  },
+  {
+   "name": "e44c07d50d47.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1800667_2020.htm::section_1A",
+   "latency_ms": 1259,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 0,
+    "forward_looking": 1,
+    "audience_level": 0
+   },
+   "parsed": {
+    "summary": "PQ Group Holdings Inc. operates as an integrated global supplier of specialty catalysts and chemicals. The company recently sold two business segments: Performance Materials for $650 million (completed in 2020) and Performance Chemicals for $1.1 billion (expected completion in 2021). Its products focus on environmental improvements, consumer goods enhancement, and sustainability.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 600
+  },
+  {
+   "name": "ecfa64d77819.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1404655_2020.htm::section_7",
+   "latency_ms": 1279,
+   "schema_ok": true,
+   "agree": {
+    "section_type": 0,
+    "specificity": 1,
+    "numeric_density": 1,
+    "forward_looking": 1,
+    "audience_level": 1
+   },
+   "parsed": {
+    "summary": "PQ Group Holdings Inc. operates as an integrated global supplier of specialty catalysts and chemicals. The company recently sold two business segments: Performance Materials for $650 million (completed in 2020) and Performance Chemicals for $1.1 billion (expected completion in 2021). Its products focus on environmental improvements, consumer goods enhancement, and sustainability.",
+    "section_type": "business_overview",
+    "specificity": "company_specific",
+    "numeric_density": "medium",
+    "forward_looking": "some",
+    "audience_level": "informed"
+   },
+   "raw_len": 600
+  },
+  {
+   "name": "ed6c1d1e8cb0.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1703489_2020.htm::section_1",
+   "latency_ms": 2379,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2026
+  },
+  {
+   "name": "f279be37d541.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1723089_2020.htm::section_1A",
+   "latency_ms": 2359,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1925
+  },
+  {
+   "name": "f5bd9c7963a9.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1800667_2020.htm::section_7",
+   "latency_ms": 2380,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1922
+  },
+  {
+   "name": "f7a4e5039dc3.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1718108_2020.htm::section_7",
+   "latency_ms": 2376,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 1933
+  },
+  {
+   "name": "fcd9aac5a12f.json",
+   "url": "hf://datasets/eloukas/edgar-corpus/2020/test.jsonl#1310114_2020.htm::section_7",
+   "latency_ms": 2359,
+   "schema_ok": false,
+   "agree": {},
+   "parsed": null,
+   "raw_len": 2124
+  }
+ ]
+}
